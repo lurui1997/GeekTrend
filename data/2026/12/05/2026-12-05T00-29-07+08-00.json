@@ -1,0 +1,355 @@
+{
+  "fetched_at": "2026-12-05T00:29:07+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 10,
+  "ai_agent_project_count": 4,
+  "ai_agent_project_ratio": 0.4,
+  "repositories": [
+    {
+      "repository_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "contributors": [
+        {
+          "username": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "gabimoncha",
+          "url": "https://github.com/gabimoncha"
+        }
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "contributors": [
+        {
+          "username": "laanwj",
+          "url": "https://github.com/laanwj"
+        },
+        {
+          "username": "fanquake",
+          "url": "https://github.com/fanquake"
+        },
+        {
+          "username": "achow101",
+          "url": "https://github.com/achow101"
+        },
+        {
+          "username": "sipa",
+          "url": "https://github.com/sipa"
+        },
+        {
+          "username": "hebasto",
+          "url": "https://github.com/hebasto"
+        }
+      ],
+      "description": "Bitcoin Core integration/staging tree",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Netherlands",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "laanwj: location=The Netherlands"
+      ]
+    },
+    {
+      "repository_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "contributors": [
+        {
+          "username": "i-subham23",
+          "url": "https://github.com/i-subham23"
+        },
+        {
+          "username": "AbhinRustagi",
+          "url": "https://github.com/AbhinRustagi"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ankit-thesys",
+          "url": "https://github.com/ankit-thesys"
+        },
+        {
+          "username": "zahlekhan",
+          "url": "https://github.com/zahlekhan"
+        }
+      ],
+      "description": "The Open Standard for Generative UI",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "contributors": [
+        {
+          "username": "rohitprasad15",
+          "url": "https://github.com/rohitprasad15"
+        },
+        {
+          "username": "devikaverma",
+          "url": "https://github.com/devikaverma"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "rkfshakti",
+          "url": "https://github.com/rkfshakti"
+        },
+        {
+          "username": "Ayushdevo",
+          "url": "https://github.com/Ayushdevo"
+        }
+      ],
+      "description": null,
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "contributors": [
+        {
+          "username": "Camilotk",
+          "url": "https://github.com/Camilotk"
+        },
+        {
+          "username": "mateusrovedaa",
+          "url": "https://github.com/mateusrovedaa"
+        },
+        {
+          "username": "matheusfelipeog",
+          "url": "https://github.com/matheusfelipeog"
+        },
+        {
+          "username": "jeffque",
+          "url": "https://github.com/jeffque"
+        },
+        {
+          "username": "alissongdev",
+          "url": "https://github.com/alissongdev"
+        }
+      ],
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "primary_language": null,
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "contributors": [
+        {
+          "username": "ravindu644",
+          "url": "https://github.com/ravindu644"
+        },
+        {
+          "username": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "username": "yoshi3jp",
+          "url": "https://github.com/yoshi3jp"
+        },
+        {
+          "username": "snowwolf725",
+          "url": "https://github.com/snowwolf725"
+        },
+        {
+          "username": "seriaTvT",
+          "url": "https://github.com/seriaTvT"
+        }
+      ],
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "primary_language": "Kotlin",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "contributors": [
+        {
+          "username": "varonix0",
+          "url": "https://github.com/varonix0"
+        },
+        {
+          "username": "maidul98",
+          "url": "https://github.com/maidul98"
+        },
+        {
+          "username": "akhilmhdh",
+          "url": "https://github.com/akhilmhdh"
+        },
+        {
+          "username": "scott-ray-wilson",
+          "url": "https://github.com/scott-ray-wilson"
+        },
+        {
+          "username": "sheensantoscapadngan",
+          "url": "https://github.com/sheensantoscapadngan"
+        }
+      ],
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "contributors": [
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "poteto",
+          "url": "https://github.com/poteto"
+        },
+        {
+          "username": "djiang-jq",
+          "url": "https://github.com/djiang-jq"
+        },
+        {
+          "username": "minupalaniappan",
+          "url": "https://github.com/minupalaniappan"
+        },
+        {
+          "username": "ericzakariasson",
+          "url": "https://github.com/ericzakariasson"
+        }
+      ],
+      "description": "Cursor plugin specification and official plugins",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "contributors": [
+        {
+          "username": "OrKoN",
+          "url": "https://github.com/OrKoN"
+        },
+        {
+          "username": "Lightning00Blade",
+          "url": "https://github.com/Lightning00Blade"
+        },
+        {
+          "username": "yulunz",
+          "url": "https://github.com/yulunz"
+        },
+        {
+          "username": "browser-automation-bot",
+          "url": "https://github.com/browser-automation-bot"
+        }
+      ],
+      "description": "Chrome DevTools for coding agents",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "contributors": [
+        {
+          "username": "Yijia-Xiao",
+          "url": "https://github.com/Yijia-Xiao"
+        },
+        {
+          "username": "EdwardoSunny",
+          "url": "https://github.com/EdwardoSunny"
+        },
+        {
+          "username": "CadeYu",
+          "url": "https://github.com/CadeYu"
+        },
+        {
+          "username": "luohy15",
+          "url": "https://github.com/luohy15"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "EdwardoSunny: location=San Diego, CA"
+      ]
+    }
+  ]
+}
