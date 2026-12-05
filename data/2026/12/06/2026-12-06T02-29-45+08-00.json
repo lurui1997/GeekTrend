@@ -1,0 +1,485 @@
+{
+  "fetched_at": "2026-12-06T02:29:45+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 14,
+  "ai_agent_project_count": 7,
+  "ai_agent_project_ratio": 0.5,
+  "repositories": [
+    {
+      "repository_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "contributors": [
+        {
+          "username": "varonix0",
+          "url": "https://github.com/varonix0"
+        },
+        {
+          "username": "maidul98",
+          "url": "https://github.com/maidul98"
+        },
+        {
+          "username": "akhilmhdh",
+          "url": "https://github.com/akhilmhdh"
+        },
+        {
+          "username": "scott-ray-wilson",
+          "url": "https://github.com/scott-ray-wilson"
+        },
+        {
+          "username": "sheensantoscapadngan",
+          "url": "https://github.com/sheensantoscapadngan"
+        }
+      ],
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "contributors": [
+        {
+          "username": "jundot",
+          "url": "https://github.com/jundot"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "cfbraun",
+          "url": "https://github.com/cfbraun"
+        },
+        {
+          "username": "LXD-8",
+          "url": "https://github.com/LXD-8"
+        }
+      ],
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "contributors": [
+        {
+          "username": "danielhanchen",
+          "url": "https://github.com/danielhanchen"
+        },
+        {
+          "username": "shimmyshimmer",
+          "url": "https://github.com/shimmyshimmer"
+        },
+        {
+          "username": "NilayYadav",
+          "url": "https://github.com/NilayYadav"
+        },
+        {
+          "username": "rolandtannous",
+          "url": "https://github.com/rolandtannous"
+        }
+      ],
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "rolandtannous: location=London"
+      ]
+    },
+    {
+      "repository_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "contributors": [
+        {
+          "username": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "gabimoncha",
+          "url": "https://github.com/gabimoncha"
+        }
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "contributors": [
+        {
+          "username": "laanwj",
+          "url": "https://github.com/laanwj"
+        },
+        {
+          "username": "fanquake",
+          "url": "https://github.com/fanquake"
+        },
+        {
+          "username": "achow101",
+          "url": "https://github.com/achow101"
+        },
+        {
+          "username": "sipa",
+          "url": "https://github.com/sipa"
+        },
+        {
+          "username": "hebasto",
+          "url": "https://github.com/hebasto"
+        }
+      ],
+      "description": "Bitcoin Core integration/staging tree",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Netherlands",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "laanwj: location=The Netherlands"
+      ]
+    },
+    {
+      "repository_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "contributors": [
+        {
+          "username": "Niko1221",
+          "url": "https://github.com/Niko1221"
+        },
+        {
+          "username": "LaurentZuijdwijk",
+          "url": "https://github.com/LaurentZuijdwijk"
+        },
+        {
+          "username": "havok2-htwo",
+          "url": "https://github.com/havok2-htwo"
+        },
+        {
+          "username": "Vop3p",
+          "url": "https://github.com/Vop3p"
+        },
+        {
+          "username": "j-luwierski",
+          "url": "https://github.com/j-luwierski"
+        }
+      ],
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "LaurentZuijdwijk: location=London"
+      ]
+    },
+    {
+      "repository_name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "contributors": [
+        {
+          "username": "ggerganov",
+          "url": "https://github.com/ggerganov"
+        },
+        {
+          "username": "ngxson",
+          "url": "https://github.com/ngxson"
+        },
+        {
+          "username": "CISC",
+          "url": "https://github.com/CISC"
+        },
+        {
+          "username": "JohannesGaessler",
+          "url": "https://github.com/JohannesGaessler"
+        },
+        {
+          "username": "slaren",
+          "url": "https://github.com/slaren"
+        }
+      ],
+      "description": "LLM inference in C/C++",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "ngxson: location=France"
+      ]
+    },
+    {
+      "repository_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "contributors": [
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "poteto",
+          "url": "https://github.com/poteto"
+        },
+        {
+          "username": "djiang-jq",
+          "url": "https://github.com/djiang-jq"
+        },
+        {
+          "username": "minupalaniappan",
+          "url": "https://github.com/minupalaniappan"
+        },
+        {
+          "username": "ericzakariasson",
+          "url": "https://github.com/ericzakariasson"
+        }
+      ],
+      "description": "Cursor plugin specification and official plugins",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "contributors": [
+        {
+          "username": "i-subham23",
+          "url": "https://github.com/i-subham23"
+        },
+        {
+          "username": "AbhinRustagi",
+          "url": "https://github.com/AbhinRustagi"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ankit-thesys",
+          "url": "https://github.com/ankit-thesys"
+        },
+        {
+          "username": "zahlekhan",
+          "url": "https://github.com/zahlekhan"
+        }
+      ],
+      "description": "The Open Standard for Generative UI",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "contributors": [
+        {
+          "username": "Alishahryar1",
+          "url": "https://github.com/Alishahryar1"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "Tanishq-1",
+          "url": "https://github.com/Tanishq-1"
+        }
+      ],
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "contributors": [
+        {
+          "username": "ebentley-figma",
+          "url": "https://github.com/ebentley-figma"
+        },
+        {
+          "username": "dwong-figma",
+          "url": "https://github.com/dwong-figma"
+        },
+        {
+          "username": "amuttur-figma",
+          "url": "https://github.com/amuttur-figma"
+        },
+        {
+          "username": "mwilliams-figma",
+          "url": "https://github.com/mwilliams-figma"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "A guide on how to use the Figma MCP server",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "contributors": [
+        {
+          "username": "OrKoN",
+          "url": "https://github.com/OrKoN"
+        },
+        {
+          "username": "Lightning00Blade",
+          "url": "https://github.com/Lightning00Blade"
+        },
+        {
+          "username": "yulunz",
+          "url": "https://github.com/yulunz"
+        },
+        {
+          "username": "browser-automation-bot",
+          "url": "https://github.com/browser-automation-bot"
+        }
+      ],
+      "description": "Chrome DevTools for coding agents",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "contributors": [
+        {
+          "username": "necatiozmen",
+          "url": "https://github.com/necatiozmen"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "omeraplak",
+          "url": "https://github.com/omeraplak"
+        },
+        {
+          "username": "doanbactam",
+          "url": "https://github.com/doanbactam"
+        },
+        {
+          "username": "LeeDoYup",
+          "url": "https://github.com/LeeDoYup"
+        }
+      ],
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "primary_language": null,
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "LeeDoYup: location=New York"
+      ]
+    },
+    {
+      "repository_name": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "contributors": [
+        {
+          "username": "ArnasDon",
+          "url": "https://github.com/ArnasDon"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ivanmercedes",
+          "url": "https://github.com/ivanmercedes"
+        },
+        {
+          "username": "opastorello",
+          "url": "https://github.com/opastorello"
+        }
+      ],
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    }
+  ]
+}
