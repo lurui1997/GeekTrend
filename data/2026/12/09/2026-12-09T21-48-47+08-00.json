@@ -1,0 +1,436 @@
+{
+  "fetched_at": "2026-12-09T21:48:47+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 13,
+  "ai_agent_project_count": 8,
+  "ai_agent_project_ratio": 0.6154,
+  "repositories": [
+    {
+      "repository_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "contributors": [
+        {
+          "username": "OrKoN",
+          "url": "https://github.com/OrKoN"
+        },
+        {
+          "username": "Lightning00Blade",
+          "url": "https://github.com/Lightning00Blade"
+        },
+        {
+          "username": "yulunz",
+          "url": "https://github.com/yulunz"
+        },
+        {
+          "username": "browser-automation-bot",
+          "url": "https://github.com/browser-automation-bot"
+        }
+      ],
+      "description": "Chrome DevTools for coding agents",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "contributors": [
+        {
+          "username": "anerli",
+          "url": "https://github.com/anerli"
+        },
+        {
+          "username": "thrgreenwald",
+          "url": "https://github.com/thrgreenwald"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ambikeesshh",
+          "url": "https://github.com/ambikeesshh"
+        }
+      ],
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "contributors": [
+        {
+          "username": "PurpleCHOIms",
+          "url": "https://github.com/PurpleCHOIms"
+        },
+        {
+          "username": "NetVar1337",
+          "url": "https://github.com/NetVar1337"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ChazyTheBest",
+          "url": "https://github.com/ChazyTheBest"
+        }
+      ],
+      "description": "Autonomous Hacking Agent for Red Team",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "contributors": [
+        {
+          "username": "danielhanchen",
+          "url": "https://github.com/danielhanchen"
+        },
+        {
+          "username": "shimmyshimmer",
+          "url": "https://github.com/shimmyshimmer"
+        },
+        {
+          "username": "NilayYadav",
+          "url": "https://github.com/NilayYadav"
+        },
+        {
+          "username": "rolandtannous",
+          "url": "https://github.com/rolandtannous"
+        }
+      ],
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "rolandtannous: location=London"
+      ]
+    },
+    {
+      "repository_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "contributors": [
+        {
+          "username": "nicoloboschi",
+          "url": "https://github.com/nicoloboschi"
+        },
+        {
+          "username": "benfrank241",
+          "url": "https://github.com/benfrank241"
+        },
+        {
+          "username": "cdbartholomew",
+          "url": "https://github.com/cdbartholomew"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "r266-tech",
+          "url": "https://github.com/r266-tech"
+        }
+      ],
+      "description": "Hindsight: Agent Memory That Learns",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Italy",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "nicoloboschi: location=Italy"
+      ]
+    },
+    {
+      "repository_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "contributors": [
+        {
+          "username": "ruvnet",
+          "url": "https://github.com/ruvnet"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "username": "proffesor-for-testing",
+          "url": "https://github.com/proffesor-for-testing"
+        }
+      ],
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "contributors": [
+        {
+          "username": "mksglu",
+          "url": "https://github.com/mksglu"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ipedro",
+          "url": "https://github.com/ipedro"
+        },
+        {
+          "username": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        }
+      ],
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "mksglu: location=London"
+      ]
+    },
+    {
+      "repository_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "PurpleDoubleD",
+          "url": "https://github.com/PurpleDoubleD"
+        },
+        {
+          "username": "Kizerfluid",
+          "url": "https://github.com/Kizerfluid"
+        },
+        {
+          "username": "dorengstearns",
+          "url": "https://github.com/dorengstearns"
+        }
+      ],
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "contributors": [
+        {
+          "username": "RockChinQ",
+          "url": "https://github.com/RockChinQ"
+        },
+        {
+          "username": "huanghuoguoguo",
+          "url": "https://github.com/huanghuoguoguo"
+        },
+        {
+          "username": "multica-agent",
+          "url": "https://github.com/multica-agent"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "dadachann",
+          "url": "https://github.com/dadachann"
+        }
+      ],
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "contributors": [
+        {
+          "username": "ethanplusai",
+          "url": "https://github.com/ethanplusai"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "gabrielaoimevbore-beep",
+          "url": "https://github.com/gabrielaoimevbore-beep"
+        },
+        {
+          "username": "thekasyap",
+          "url": "https://github.com/thekasyap"
+        },
+        {
+          "username": "xiaoheiai4719-collab",
+          "url": "https://github.com/xiaoheiai4719-collab"
+        }
+      ],
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "contributors": [
+        {
+          "username": "ibuildthecloud",
+          "url": "https://github.com/ibuildthecloud"
+        },
+        {
+          "username": "kinarashah",
+          "url": "https://github.com/kinarashah"
+        },
+        {
+          "username": "dramich",
+          "url": "https://github.com/dramich"
+        },
+        {
+          "username": "jakefhyde",
+          "url": "https://github.com/jakefhyde"
+        },
+        {
+          "username": "jiaqiluo",
+          "url": "https://github.com/jiaqiluo"
+        }
+      ],
+      "description": "Complete container management platform",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "XiaomingX/ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "contributors": [
+        {
+          "username": "XiaomingX",
+          "url": "https://github.com/XiaomingX"
+        }
+      ],
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "primary_language": "CSS",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Japan",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "XiaomingX: location=Japan"
+      ]
+    },
+    {
+      "repository_name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "contributors": [
+        {
+          "username": "elasticsearchmachine",
+          "url": "https://github.com/elasticsearchmachine"
+        },
+        {
+          "username": "kimchy",
+          "url": "https://github.com/kimchy"
+        },
+        {
+          "username": "martijnvg",
+          "url": "https://github.com/martijnvg"
+        },
+        {
+          "username": "nik9000",
+          "url": "https://github.com/nik9000"
+        },
+        {
+          "username": "s1monw",
+          "url": "https://github.com/s1monw"
+        }
+      ],
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "primary_language": "Java",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    }
+  ]
+}
