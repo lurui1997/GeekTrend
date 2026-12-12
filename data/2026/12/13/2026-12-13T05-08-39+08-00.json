@@ -1,0 +1,411 @@
+{
+  "fetched_at": "2026-12-13T05:08:39+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 12,
+  "ai_agent_project_count": 7,
+  "ai_agent_project_ratio": 0.5833,
+  "repositories": [
+    {
+      "repository_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "contributors": [
+        {
+          "username": "mksglu",
+          "url": "https://github.com/mksglu"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ipedro",
+          "url": "https://github.com/ipedro"
+        },
+        {
+          "username": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        }
+      ],
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "mksglu: location=London"
+      ]
+    },
+    {
+      "repository_name": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "contributors": [
+        {
+          "username": "Veykril",
+          "url": "https://github.com/Veykril"
+        },
+        {
+          "username": "Anthony-Eid",
+          "url": "https://github.com/Anthony-Eid"
+        },
+        {
+          "username": "reflectronic",
+          "url": "https://github.com/reflectronic"
+        },
+        {
+          "username": "SomeoneToIgnore",
+          "url": "https://github.com/SomeoneToIgnore"
+        },
+        {
+          "username": "ConradIrwin",
+          "url": "https://github.com/ConradIrwin"
+        }
+      ],
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "contributors": [
+        {
+          "username": "RockChinQ",
+          "url": "https://github.com/RockChinQ"
+        },
+        {
+          "username": "huanghuoguoguo",
+          "url": "https://github.com/huanghuoguoguo"
+        },
+        {
+          "username": "multica-agent",
+          "url": "https://github.com/multica-agent"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "dadachann",
+          "url": "https://github.com/dadachann"
+        }
+      ],
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "contributors": [
+        {
+          "username": "BaaRai",
+          "url": "https://github.com/BaaRai"
+        },
+        {
+          "username": "Autumn-27",
+          "url": "https://github.com/Autumn-27"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Coff0xc",
+          "url": "https://github.com/Coff0xc"
+        },
+        {
+          "username": "neouks",
+          "url": "https://github.com/neouks"
+        }
+      ],
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Hong Kong",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "Coff0xc: location=Hong kong"
+      ]
+    },
+    {
+      "repository_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "contributors": [
+        {
+          "username": "Wires77",
+          "url": "https://github.com/Wires77"
+        },
+        {
+          "username": "LocalIdentity",
+          "url": "https://github.com/LocalIdentity"
+        },
+        {
+          "username": "ppoelzl",
+          "url": "https://github.com/ppoelzl"
+        },
+        {
+          "username": "Blitz54",
+          "url": "https://github.com/Blitz54"
+        }
+      ],
+      "description": null,
+      "primary_language": "Lua",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "contributors": [
+        {
+          "username": "literally-dan",
+          "url": "https://github.com/literally-dan"
+        },
+        {
+          "username": "CooperSheroy",
+          "url": "https://github.com/CooperSheroy"
+        },
+        {
+          "username": "kennysarnoski-jarvis",
+          "url": "https://github.com/kennysarnoski-jarvis"
+        }
+      ],
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "contributors": [
+        {
+          "username": "koala73",
+          "url": "https://github.com/koala73"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "SebastienMelki",
+          "url": "https://github.com/SebastienMelki"
+        }
+      ],
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "contributors": [
+        {
+          "username": "davidmckayv",
+          "url": "https://github.com/davidmckayv"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "guidovizoso",
+          "url": "https://github.com/guidovizoso"
+        },
+        {
+          "username": "kevin9327",
+          "url": "https://github.com/kevin9327"
+        }
+      ],
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "contributors": [
+        {
+          "username": "teknium1",
+          "url": "https://github.com/teknium1"
+        },
+        {
+          "username": "kshitijk4poor",
+          "url": "https://github.com/kshitijk4poor"
+        },
+        {
+          "username": "OutThisLife",
+          "url": "https://github.com/OutThisLife"
+        },
+        {
+          "username": "c2h5oh",
+          "url": "https://github.com/c2h5oh"
+        },
+        {
+          "username": "BearHuddleston",
+          "url": "https://github.com/BearHuddleston"
+        }
+      ],
+      "description": "The agent that grows with you",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "BearHuddleston: location=United States"
+      ]
+    },
+    {
+      "repository_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "contributors": [
+        {
+          "username": "DietrichGebert",
+          "url": "https://github.com/DietrichGebert"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        },
+        {
+          "username": "Lakshya77089",
+          "url": "https://github.com/Lakshya77089"
+        },
+        {
+          "username": "dhedhialy",
+          "url": "https://github.com/dhedhialy"
+        }
+      ],
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "ousamabenyounes: location=France / Paris"
+      ]
+    },
+    {
+      "repository_name": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "contributors": [
+        {
+          "username": "steventohme",
+          "url": "https://github.com/steventohme"
+        },
+        {
+          "username": "aminsamir45",
+          "url": "https://github.com/aminsamir45"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "weave-router",
+          "url": "https://github.com/weave-router"
+        }
+      ],
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "contributors": [
+        {
+          "username": "twobirdsfly",
+          "url": "https://github.com/twobirdsfly"
+        },
+        {
+          "username": "wym572",
+          "url": "https://github.com/wym572"
+        },
+        {
+          "username": "rangerTao",
+          "url": "https://github.com/rangerTao"
+        },
+        {
+          "username": "dclindev",
+          "url": "https://github.com/dclindev"
+        }
+      ],
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "China",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "rangerTao: location=beijing"
+      ]
+    }
+  ]
+}
