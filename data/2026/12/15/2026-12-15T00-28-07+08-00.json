@@ -1,0 +1,459 @@
+{
+  "fetched_at": "2026-12-15T00:28:07+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 13,
+  "ai_agent_project_count": 7,
+  "ai_agent_project_ratio": 0.5385,
+  "repositories": [
+    {
+      "repository_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "contributors": [
+        {
+          "username": "miguel-heygen",
+          "url": "https://github.com/miguel-heygen"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "vanceingalls",
+          "url": "https://github.com/vanceingalls"
+        },
+        {
+          "username": "jrusso1020",
+          "url": "https://github.com/jrusso1020"
+        },
+        {
+          "username": "ukimsanov",
+          "url": "https://github.com/ukimsanov"
+        }
+      ],
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "jrusso1020: location=Ft. Lauderdale, Florida -> New York, New York"
+      ]
+    },
+    {
+      "repository_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "contributors": [
+        {
+          "username": "mksglu",
+          "url": "https://github.com/mksglu"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ipedro",
+          "url": "https://github.com/ipedro"
+        },
+        {
+          "username": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        }
+      ],
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "mksglu: location=London"
+      ]
+    },
+    {
+      "repository_name": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "contributors": [
+        {
+          "username": "abhinavxd",
+          "url": "https://github.com/abhinavxd"
+        },
+        {
+          "username": "csr4422",
+          "url": "https://github.com/csr4422"
+        },
+        {
+          "username": "jleroy",
+          "url": "https://github.com/jleroy"
+        },
+        {
+          "username": "Gumbraise",
+          "url": "https://github.com/Gumbraise"
+        }
+      ],
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "India",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "abhinavxd: location=Bangalore, India"
+      ]
+    },
+    {
+      "repository_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "contributors": [
+        {
+          "username": "ludovic111",
+          "url": "https://github.com/ludovic111"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "rdbtCVS",
+          "url": "https://github.com/rdbtCVS"
+        },
+        {
+          "username": "kacpherek",
+          "url": "https://github.com/kacpherek"
+        },
+        {
+          "username": "codex",
+          "url": "https://github.com/codex"
+        }
+      ],
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude",
+        "codex"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "contributors": [
+        {
+          "username": "dkundel-openai",
+          "url": "https://github.com/dkundel-openai"
+        },
+        {
+          "username": "gverma-openai",
+          "url": "https://github.com/gverma-openai"
+        },
+        {
+          "username": "vb-openai",
+          "url": "https://github.com/vb-openai"
+        },
+        {
+          "username": "ae-openai",
+          "url": "https://github.com/ae-openai"
+        },
+        {
+          "username": "quuu",
+          "url": "https://github.com/quuu"
+        }
+      ],
+      "description": "Skills Catalog for Codex",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "contributors": [
+        {
+          "username": "Alishahryar1",
+          "url": "https://github.com/Alishahryar1"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "Tanishq-1",
+          "url": "https://github.com/Tanishq-1"
+        }
+      ],
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "contributors": [
+        {
+          "username": "twobirdsfly",
+          "url": "https://github.com/twobirdsfly"
+        },
+        {
+          "username": "1395490241lhj-code",
+          "url": "https://github.com/1395490241lhj-code"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "wym572",
+          "url": "https://github.com/wym572"
+        },
+        {
+          "username": "rangerTao",
+          "url": "https://github.com/rangerTao"
+        }
+      ],
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "rangerTao: location=beijing"
+      ]
+    },
+    {
+      "repository_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "contributors": [
+        {
+          "username": "AlexsJones",
+          "url": "https://github.com/AlexsJones"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "three-foxes-in-a-trenchcoat",
+          "url": "https://github.com/three-foxes-in-a-trenchcoat"
+        }
+      ],
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "AlexsJones: location=London"
+      ]
+    },
+    {
+      "repository_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "contributors": [
+        {
+          "username": "ajmallesh",
+          "url": "https://github.com/ajmallesh"
+        },
+        {
+          "username": "ezl-keygraph",
+          "url": "https://github.com/ezl-keygraph"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "keygraphVarun",
+          "url": "https://github.com/keygraphVarun"
+        },
+        {
+          "username": "george-keygraph",
+          "url": "https://github.com/george-keygraph"
+        }
+      ],
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "contributors": [
+        {
+          "username": "teknium1",
+          "url": "https://github.com/teknium1"
+        },
+        {
+          "username": "kshitijk4poor",
+          "url": "https://github.com/kshitijk4poor"
+        },
+        {
+          "username": "OutThisLife",
+          "url": "https://github.com/OutThisLife"
+        },
+        {
+          "username": "c2h5oh",
+          "url": "https://github.com/c2h5oh"
+        },
+        {
+          "username": "BearHuddleston",
+          "url": "https://github.com/BearHuddleston"
+        }
+      ],
+      "description": "The agent that grows with you",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "BearHuddleston: location=United States"
+      ]
+    },
+    {
+      "repository_name": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "contributors": [
+        {
+          "username": "Chocobo1",
+          "url": "https://github.com/Chocobo1"
+        },
+        {
+          "username": "sledgehammer999",
+          "url": "https://github.com/sledgehammer999"
+        },
+        {
+          "username": "glassez",
+          "url": "https://github.com/glassez"
+        },
+        {
+          "username": "Piccirello",
+          "url": "https://github.com/Piccirello"
+        },
+        {
+          "username": "zeule",
+          "url": "https://github.com/zeule"
+        }
+      ],
+      "description": "qBittorrent BitTorrent client",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "contributors": [
+        {
+          "username": "ted-at-openai",
+          "url": "https://github.com/ted-at-openai"
+        },
+        {
+          "username": "simonpfish",
+          "url": "https://github.com/simonpfish"
+        },
+        {
+          "username": "colin-openai",
+          "url": "https://github.com/colin-openai"
+        },
+        {
+          "username": "logankilpatrick",
+          "url": "https://github.com/logankilpatrick"
+        },
+        {
+          "username": "kkahadze-oai",
+          "url": "https://github.com/kkahadze-oai"
+        }
+      ],
+      "description": "Examples and guides for using the OpenAI API",
+      "primary_language": "Jupyter Notebook",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "colin-openai: location=Glasgow, UK"
+      ]
+    },
+    {
+      "repository_name": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "contributors": [
+        {
+          "username": "rom1v",
+          "url": "https://github.com/rom1v"
+        },
+        {
+          "username": "yume-chan",
+          "url": "https://github.com/yume-chan"
+        },
+        {
+          "username": "npes87184",
+          "url": "https://github.com/npes87184"
+        },
+        {
+          "username": "brunoais",
+          "url": "https://github.com/brunoais"
+        },
+        {
+          "username": "DavidEide",
+          "url": "https://github.com/DavidEide"
+        }
+      ],
+      "description": "Display and control your Android device",
+      "primary_language": "C",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "rom1v: location=Paris, France"
+      ]
+    }
+  ]
+}
