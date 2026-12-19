@@ -1,0 +1,447 @@
+{
+  "fetched_at": "2026-12-19T15:06:51+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 13,
+  "ai_agent_project_count": 4,
+  "ai_agent_project_ratio": 0.3077,
+  "repositories": [
+    {
+      "repository_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "contributors": [
+        {
+          "username": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "gabimoncha",
+          "url": "https://github.com/gabimoncha"
+        }
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx"
+        },
+        {
+          "username": "ThomasKirst",
+          "url": "https://github.com/ThomasKirst"
+        },
+        {
+          "username": "mogheess",
+          "url": "https://github.com/mogheess"
+        }
+      ],
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "contributors": [
+        {
+          "username": "cching-openai",
+          "url": "https://github.com/cching-openai"
+        },
+        {
+          "username": "ashwinm-oai",
+          "url": "https://github.com/ashwinm-oai"
+        },
+        {
+          "username": "Aismit",
+          "url": "https://github.com/Aismit"
+        },
+        {
+          "username": "vb-openai",
+          "url": "https://github.com/vb-openai"
+        },
+        {
+          "username": "gverma-openai",
+          "url": "https://github.com/gverma-openai"
+        }
+      ],
+      "description": "OpenAI Plugins",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "php/php-src",
+      "url": "https://github.com/php/php-src",
+      "contributors": [
+        {
+          "username": "dstogov",
+          "url": "https://github.com/dstogov"
+        },
+        {
+          "username": "nikic",
+          "url": "https://github.com/nikic"
+        },
+        {
+          "username": "weltling",
+          "url": "https://github.com/weltling"
+        },
+        {
+          "username": "cmb69",
+          "url": "https://github.com/cmb69"
+        },
+        {
+          "username": "iliaal",
+          "url": "https://github.com/iliaal"
+        }
+      ],
+      "description": "The PHP Interpreter",
+      "primary_language": "C",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "contributors": [
+        {
+          "username": "philschmid",
+          "url": "https://github.com/philschmid"
+        },
+        {
+          "username": "markmcd",
+          "url": "https://github.com/markmcd"
+        },
+        {
+          "username": "Giom-V",
+          "url": "https://github.com/Giom-V"
+        },
+        {
+          "username": "thorwebdev",
+          "url": "https://github.com/thorwebdev"
+        }
+      ],
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "Giom-V: location=Paris and Rennes"
+      ]
+    },
+    {
+      "repository_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "contributors": [
+        {
+          "username": "adeebshihadeh",
+          "url": "https://github.com/adeebshihadeh"
+        },
+        {
+          "username": "sshane",
+          "url": "https://github.com/sshane"
+        },
+        {
+          "username": "deanlee",
+          "url": "https://github.com/deanlee"
+        },
+        {
+          "username": "pd0wm",
+          "url": "https://github.com/pd0wm"
+        },
+        {
+          "username": "haraschax",
+          "url": "https://github.com/haraschax"
+        }
+      ],
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "adeebshihadeh: location=San Diego",
+        "sshane: location=San Diego, CA",
+        "haraschax: location=San Diego"
+      ]
+    },
+    {
+      "repository_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "shanraisshan",
+          "url": "https://github.com/shanraisshan"
+        },
+        {
+          "username": "neutmute",
+          "url": "https://github.com/neutmute"
+        },
+        {
+          "username": "shayangd",
+          "url": "https://github.com/shayangd"
+        }
+      ],
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "primary_language": "HTML",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "contributors": [
+        {
+          "username": "obra",
+          "url": "https://github.com/obra"
+        },
+        {
+          "username": "arittr",
+          "url": "https://github.com/arittr"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "clkao",
+          "url": "https://github.com/clkao"
+        },
+        {
+          "username": "arimu1",
+          "url": "https://github.com/arimu1"
+        }
+      ],
+      "description": "An agentic skills framework & software development methodology that works.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "unitycatalog/unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "contributors": [
+        {
+          "username": "yili-db",
+          "url": "https://github.com/yili-db"
+        },
+        {
+          "username": "maharanay22",
+          "url": "https://github.com/maharanay22"
+        },
+        {
+          "username": "BenWilson2",
+          "url": "https://github.com/BenWilson2"
+        },
+        {
+          "username": "timothyw553",
+          "url": "https://github.com/timothyw553"
+        },
+        {
+          "username": "tdas",
+          "url": "https://github.com/tdas"
+        }
+      ],
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "primary_language": "Java",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "maharanay22: location=Cumming, GA, USA"
+      ]
+    },
+    {
+      "repository_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "contributors": [
+        {
+          "username": "yujonglee",
+          "url": "https://github.com/yujonglee"
+        },
+        {
+          "username": "ComputelessComputer",
+          "url": "https://github.com/ComputelessComputer"
+        },
+        {
+          "username": "duckduckhero",
+          "url": "https://github.com/duckduckhero"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ],
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "contributors": [
+        {
+          "username": "knqyf263",
+          "url": "https://github.com/knqyf263"
+        },
+        {
+          "username": "DmitriyLewen",
+          "url": "https://github.com/DmitriyLewen"
+        },
+        {
+          "username": "nikpivkin",
+          "url": "https://github.com/nikpivkin"
+        },
+        {
+          "username": "simar7",
+          "url": "https://github.com/simar7"
+        }
+      ],
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "contributors": [
+        {
+          "username": "wangxiyuan",
+          "url": "https://github.com/wangxiyuan"
+        },
+        {
+          "username": "zhangxinyuehfad",
+          "url": "https://github.com/zhangxinyuehfad"
+        },
+        {
+          "username": "Potabk",
+          "url": "https://github.com/Potabk"
+        },
+        {
+          "username": "MengqingCao",
+          "url": "https://github.com/MengqingCao"
+        },
+        {
+          "username": "MrZ20",
+          "url": "https://github.com/MrZ20"
+        }
+      ],
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "contributors": [
+        {
+          "username": "peterdsharpe",
+          "url": "https://github.com/peterdsharpe"
+        },
+        {
+          "username": "ktangsali",
+          "url": "https://github.com/ktangsali"
+        },
+        {
+          "username": "coreyjadams",
+          "url": "https://github.com/coreyjadams"
+        },
+        {
+          "username": "mnabian",
+          "url": "https://github.com/mnabian"
+        },
+        {
+          "username": "CharlelieLrt",
+          "url": "https://github.com/CharlelieLrt"
+        }
+      ],
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "peterdsharpe: location=Somerville, MA, United States",
+        "CharlelieLrt: location=Santa Clara, CA, USA"
+      ]
+    }
+  ]
+}
