@@ -1,0 +1,470 @@
+{
+  "fetched_at": "2026-12-20T04:46:11+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 14,
+  "ai_agent_project_count": 5,
+  "ai_agent_project_ratio": 0.3571,
+  "repositories": [
+    {
+      "repository_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "contributors": [
+        {
+          "username": "gaspardzoss",
+          "url": "https://github.com/gaspardzoss"
+        },
+        {
+          "username": "bednarikjan",
+          "url": "https://github.com/bednarikjan"
+        },
+        {
+          "username": "mircom-g",
+          "url": "https://github.com/mircom-g"
+        },
+        {
+          "username": "alexanderwaldin",
+          "url": "https://github.com/alexanderwaldin"
+        },
+        {
+          "username": "winbergs",
+          "url": "https://github.com/winbergs"
+        }
+      ],
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx"
+        },
+        {
+          "username": "ThomasKirst",
+          "url": "https://github.com/ThomasKirst"
+        },
+        {
+          "username": "mogheess",
+          "url": "https://github.com/mogheess"
+        }
+      ],
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "contributors": [
+        {
+          "username": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "username": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "username": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Italy",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "sickn33: location=Italy"
+      ]
+    },
+    {
+      "repository_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "contributors": [
+        {
+          "username": "The3seus",
+          "url": "https://github.com/The3seus"
+        },
+        {
+          "username": "HiveForensicsAI",
+          "url": "https://github.com/HiveForensicsAI"
+        },
+        {
+          "username": "newgodev",
+          "url": "https://github.com/newgodev"
+        },
+        {
+          "username": "mahdikarray",
+          "url": "https://github.com/mahdikarray"
+        },
+        {
+          "username": "Bxsi-ai",
+          "url": "https://github.com/Bxsi-ai"
+        }
+      ],
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Italy",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "The3seus: location=Rome Italy"
+      ]
+    },
+    {
+      "repository_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "contributors": [
+        {
+          "username": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "gabimoncha",
+          "url": "https://github.com/gabimoncha"
+        }
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "contributors": [
+        {
+          "username": "adeebshihadeh",
+          "url": "https://github.com/adeebshihadeh"
+        },
+        {
+          "username": "sshane",
+          "url": "https://github.com/sshane"
+        },
+        {
+          "username": "deanlee",
+          "url": "https://github.com/deanlee"
+        },
+        {
+          "username": "pd0wm",
+          "url": "https://github.com/pd0wm"
+        },
+        {
+          "username": "haraschax",
+          "url": "https://github.com/haraschax"
+        }
+      ],
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "adeebshihadeh: location=San Diego",
+        "sshane: location=San Diego, CA",
+        "haraschax: location=San Diego"
+      ]
+    },
+    {
+      "repository_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "contributors": [
+        {
+          "username": "yujonglee",
+          "url": "https://github.com/yujonglee"
+        },
+        {
+          "username": "ComputelessComputer",
+          "url": "https://github.com/ComputelessComputer"
+        },
+        {
+          "username": "duckduckhero",
+          "url": "https://github.com/duckduckhero"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ],
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "NVIDIA/physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "contributors": [
+        {
+          "username": "peterdsharpe",
+          "url": "https://github.com/peterdsharpe"
+        },
+        {
+          "username": "ktangsali",
+          "url": "https://github.com/ktangsali"
+        },
+        {
+          "username": "coreyjadams",
+          "url": "https://github.com/coreyjadams"
+        },
+        {
+          "username": "mnabian",
+          "url": "https://github.com/mnabian"
+        },
+        {
+          "username": "CharlelieLrt",
+          "url": "https://github.com/CharlelieLrt"
+        }
+      ],
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "peterdsharpe: location=Somerville, MA, United States",
+        "CharlelieLrt: location=Santa Clara, CA, USA"
+      ]
+    },
+    {
+      "repository_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "contributors": [
+        {
+          "username": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "username": "kernelpool",
+          "url": "https://github.com/kernelpool"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "kyuz0",
+          "url": "https://github.com/kyuz0"
+        },
+        {
+          "username": "ivanfioravanti",
+          "url": "https://github.com/ivanfioravanti"
+        }
+      ],
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "primary_language": "C",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Italy",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "antirez: location=Catania, Sicily, Italy"
+      ]
+    },
+    {
+      "repository_name": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "contributors": [
+        {
+          "username": "0x4m4",
+          "url": "https://github.com/0x4m4"
+        },
+        {
+          "username": "aoxley",
+          "url": "https://github.com/aoxley"
+        }
+      ],
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "seemoo-lab/openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "contributors": [
+        {
+          "username": "schmittner",
+          "url": "https://github.com/schmittner"
+        },
+        {
+          "username": "Sn0wfreezeDev",
+          "url": "https://github.com/Sn0wfreezeDev"
+        },
+        {
+          "username": "sebinbash",
+          "url": "https://github.com/sebinbash"
+        },
+        {
+          "username": "MaxGranzow",
+          "url": "https://github.com/MaxGranzow"
+        },
+        {
+          "username": "tomasharkema",
+          "url": "https://github.com/tomasharkema"
+        }
+      ],
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "primary_language": "Swift",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Netherlands",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "tomasharkema: location=Netherlands"
+      ]
+    },
+    {
+      "repository_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "contributors": [
+        {
+          "username": "alextran1502",
+          "url": "https://github.com/alextran1502"
+        },
+        {
+          "username": "jrasm91",
+          "url": "https://github.com/jrasm91"
+        },
+        {
+          "username": "danieldietzler",
+          "url": "https://github.com/danieldietzler"
+        },
+        {
+          "username": "mertalev",
+          "url": "https://github.com/mertalev"
+        }
+      ],
+      "description": "High performance self-hosted photo and video management solution.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "alextran1502: location=United States",
+        "mertalev: location=New York, NY"
+      ]
+    },
+    {
+      "repository_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "contributors": [
+        {
+          "username": "philschmid",
+          "url": "https://github.com/philschmid"
+        },
+        {
+          "username": "markmcd",
+          "url": "https://github.com/markmcd"
+        },
+        {
+          "username": "Giom-V",
+          "url": "https://github.com/Giom-V"
+        },
+        {
+          "username": "thorwebdev",
+          "url": "https://github.com/thorwebdev"
+        }
+      ],
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "Giom-V: location=Paris and Rennes"
+      ]
+    },
+    {
+      "repository_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "contributors": [
+        {
+          "username": "warren618",
+          "url": "https://github.com/warren618"
+        },
+        {
+          "username": "shadowinlife",
+          "url": "https://github.com/shadowinlife"
+        },
+        {
+          "username": "he-yufeng",
+          "url": "https://github.com/he-yufeng"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "shadowinlife: location=Beijing",
+        "he-yufeng: location=Beijing"
+      ]
+    }
+  ]
+}
