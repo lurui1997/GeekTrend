@@ -1,0 +1,491 @@
+{
+  "fetched_at": "2026-12-21T02:00:25+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 14,
+  "ai_agent_project_count": 9,
+  "ai_agent_project_ratio": 0.6429,
+  "repositories": [
+    {
+      "repository_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "contributors": [
+        {
+          "username": "gaspardzoss",
+          "url": "https://github.com/gaspardzoss"
+        },
+        {
+          "username": "bednarikjan",
+          "url": "https://github.com/bednarikjan"
+        },
+        {
+          "username": "mircom-g",
+          "url": "https://github.com/mircom-g"
+        },
+        {
+          "username": "alexanderwaldin",
+          "url": "https://github.com/alexanderwaldin"
+        },
+        {
+          "username": "winbergs",
+          "url": "https://github.com/winbergs"
+        }
+      ],
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "contributors": [
+        {
+          "username": "The3seus",
+          "url": "https://github.com/The3seus"
+        },
+        {
+          "username": "HiveForensicsAI",
+          "url": "https://github.com/HiveForensicsAI"
+        },
+        {
+          "username": "newgodev",
+          "url": "https://github.com/newgodev"
+        },
+        {
+          "username": "mahdikarray",
+          "url": "https://github.com/mahdikarray"
+        },
+        {
+          "username": "Bxsi-ai",
+          "url": "https://github.com/Bxsi-ai"
+        }
+      ],
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Italy",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "The3seus: location=Rome Italy"
+      ]
+    },
+    {
+      "repository_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx"
+        },
+        {
+          "username": "ThomasKirst",
+          "url": "https://github.com/ThomasKirst"
+        },
+        {
+          "username": "mogheess",
+          "url": "https://github.com/mogheess"
+        }
+      ],
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "contributors": [
+        {
+          "username": "ranst91",
+          "url": "https://github.com/ranst91"
+        },
+        {
+          "username": "contextablemark",
+          "url": "https://github.com/contextablemark"
+        },
+        {
+          "username": "mme",
+          "url": "https://github.com/mme"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "jpr5",
+          "url": "https://github.com/jpr5"
+        }
+      ],
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "contributors": [
+        {
+          "username": "1jehuang",
+          "url": "https://github.com/1jehuang"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "SiavZ",
+          "url": "https://github.com/SiavZ"
+        },
+        {
+          "username": "gdamprint-cmyk",
+          "url": "https://github.com/gdamprint-cmyk"
+        }
+      ],
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "antirez/ds4",
+      "url": "https://github.com/antirez/ds4",
+      "contributors": [
+        {
+          "username": "antirez",
+          "url": "https://github.com/antirez"
+        },
+        {
+          "username": "kernelpool",
+          "url": "https://github.com/kernelpool"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "kyuz0",
+          "url": "https://github.com/kyuz0"
+        },
+        {
+          "username": "ivanfioravanti",
+          "url": "https://github.com/ivanfioravanti"
+        }
+      ],
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "primary_language": "C",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Italy",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "antirez: location=Catania, Sicily, Italy"
+      ]
+    },
+    {
+      "repository_name": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "contributors": [
+        {
+          "username": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "username": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "username": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Italy",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "sickn33: location=Italy"
+      ]
+    },
+    {
+      "repository_name": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "contributors": [
+        {
+          "username": "rux001",
+          "url": "https://github.com/rux001"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "username": "cuizy3",
+          "url": "https://github.com/cuizy3"
+        },
+        {
+          "username": "leo922oel",
+          "url": "https://github.com/leo922oel"
+        },
+        {
+          "username": "anmolg1997",
+          "url": "https://github.com/anmolg1997"
+        }
+      ],
+      "description": null,
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "contributors": [
+        {
+          "username": "SnailSploit",
+          "url": "https://github.com/SnailSploit"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "halilkirazkaya",
+          "url": "https://github.com/halilkirazkaya"
+        },
+        {
+          "username": "LvL23HT",
+          "url": "https://github.com/LvL23HT"
+        },
+        {
+          "username": "yogesh-tessl",
+          "url": "https://github.com/yogesh-tessl"
+        }
+      ],
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "contributors": [
+        {
+          "username": "yujonglee",
+          "url": "https://github.com/yujonglee"
+        },
+        {
+          "username": "ComputelessComputer",
+          "url": "https://github.com/ComputelessComputer"
+        },
+        {
+          "username": "duckduckhero",
+          "url": "https://github.com/duckduckhero"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ],
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "contributors": [
+        {
+          "username": "alextran1502",
+          "url": "https://github.com/alextran1502"
+        },
+        {
+          "username": "jrasm91",
+          "url": "https://github.com/jrasm91"
+        },
+        {
+          "username": "danieldietzler",
+          "url": "https://github.com/danieldietzler"
+        },
+        {
+          "username": "mertalev",
+          "url": "https://github.com/mertalev"
+        }
+      ],
+      "description": "High performance self-hosted photo and video management solution.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "alextran1502: location=United States",
+        "mertalev: location=New York, NY"
+      ]
+    },
+    {
+      "repository_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "contributors": [
+        {
+          "username": "ananay",
+          "url": "https://github.com/ananay"
+        },
+        {
+          "username": "kartikk-k",
+          "url": "https://github.com/kartikk-k"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "The #1 Open Source Pentest Harness",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "ananay: location=San Francisco, California, United States"
+      ]
+    },
+    {
+      "repository_name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "contributors": [
+        {
+          "username": "ng643",
+          "url": "https://github.com/ng643"
+        },
+        {
+          "username": "ZigZagBoi1",
+          "url": "https://github.com/ZigZagBoi1"
+        },
+        {
+          "username": "ArjunD717",
+          "url": "https://github.com/ArjunD717"
+        },
+        {
+          "username": "4TheDoctor",
+          "url": "https://github.com/4TheDoctor"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "primary_language": "Assembly",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "ng643: location=United Kingdom",
+        "ArjunD717: location=United Kingdom"
+      ]
+    },
+    {
+      "repository_name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "contributors": [
+        {
+          "username": "debpalash",
+          "url": "https://github.com/debpalash"
+        },
+        {
+          "username": "velixio",
+          "url": "https://github.com/velixio"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "DeryFerd",
+          "url": "https://github.com/DeryFerd"
+        },
+        {
+          "username": "kevin9327",
+          "url": "https://github.com/kevin9327"
+        }
+      ],
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    }
+  ]
+}
