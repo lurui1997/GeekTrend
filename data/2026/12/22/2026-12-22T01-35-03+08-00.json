@@ -1,0 +1,501 @@
+{
+  "fetched_at": "2026-12-22T01:35:03+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 15,
+  "ai_agent_project_count": 8,
+  "ai_agent_project_ratio": 0.5333,
+  "repositories": [
+    {
+      "repository_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx"
+        },
+        {
+          "username": "ThomasKirst",
+          "url": "https://github.com/ThomasKirst"
+        },
+        {
+          "username": "mogheess",
+          "url": "https://github.com/mogheess"
+        }
+      ],
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "contributors": [
+        {
+          "username": "gaspardzoss",
+          "url": "https://github.com/gaspardzoss"
+        },
+        {
+          "username": "bednarikjan",
+          "url": "https://github.com/bednarikjan"
+        },
+        {
+          "username": "mircom-g",
+          "url": "https://github.com/mircom-g"
+        },
+        {
+          "username": "alexanderwaldin",
+          "url": "https://github.com/alexanderwaldin"
+        },
+        {
+          "username": "winbergs",
+          "url": "https://github.com/winbergs"
+        }
+      ],
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "contributors": [
+        {
+          "username": "ananay",
+          "url": "https://github.com/ananay"
+        },
+        {
+          "username": "kartikk-k",
+          "url": "https://github.com/kartikk-k"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "The #1 Open Source Pentest Harness",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "ananay: location=San Francisco, California, United States"
+      ]
+    },
+    {
+      "repository_name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "contributors": [
+        {
+          "username": "debpalash",
+          "url": "https://github.com/debpalash"
+        },
+        {
+          "username": "velixio",
+          "url": "https://github.com/velixio"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "DeryFerd",
+          "url": "https://github.com/DeryFerd"
+        },
+        {
+          "username": "kevin9327",
+          "url": "https://github.com/kevin9327"
+        }
+      ],
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "contributors": [
+        {
+          "username": "yujonglee",
+          "url": "https://github.com/yujonglee"
+        },
+        {
+          "username": "ComputelessComputer",
+          "url": "https://github.com/ComputelessComputer"
+        },
+        {
+          "username": "duckduckhero",
+          "url": "https://github.com/duckduckhero"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ],
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "contributors": [
+        {
+          "username": "warren618",
+          "url": "https://github.com/warren618"
+        },
+        {
+          "username": "shadowinlife",
+          "url": "https://github.com/shadowinlife"
+        },
+        {
+          "username": "he-yufeng",
+          "url": "https://github.com/he-yufeng"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "shadowinlife: location=Beijing",
+        "he-yufeng: location=Beijing"
+      ]
+    },
+    {
+      "repository_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "contributors": [
+        {
+          "username": "leondz",
+          "url": "https://github.com/leondz"
+        },
+        {
+          "username": "jmartin-tech",
+          "url": "https://github.com/jmartin-tech"
+        },
+        {
+          "username": "patriciapampanelli",
+          "url": "https://github.com/patriciapampanelli"
+        },
+        {
+          "username": "erickgalinkin",
+          "url": "https://github.com/erickgalinkin"
+        }
+      ],
+      "description": "the LLM vulnerability scanner",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "contributors": [
+        {
+          "username": "hervenivon",
+          "url": "https://github.com/hervenivon"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "codex",
+          "url": "https://github.com/codex"
+        },
+        {
+          "username": "joanbanbury",
+          "url": "https://github.com/joanbanbury"
+        }
+      ],
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude",
+        "codex"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "hervenivon: location=Paris"
+      ]
+    },
+    {
+      "repository_name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "contributors": [
+        {
+          "username": "affaan-m",
+          "url": "https://github.com/affaan-m"
+        },
+        {
+          "username": "haelyra",
+          "url": "https://github.com/haelyra"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "montjeffrey",
+          "url": "https://github.com/montjeffrey"
+        },
+        {
+          "username": "Afloat16",
+          "url": "https://github.com/Afloat16"
+        }
+      ],
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "affaan-m: location=NYC"
+      ]
+    },
+    {
+      "repository_name": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "contributors": [
+        {
+          "username": "1jehuang",
+          "url": "https://github.com/1jehuang"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "SiavZ",
+          "url": "https://github.com/SiavZ"
+        },
+        {
+          "username": "gdamprint-cmyk",
+          "url": "https://github.com/gdamprint-cmyk"
+        }
+      ],
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "HuskerMinion/techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "contributors": [
+        {
+          "username": "HuskerMinion",
+          "url": "https://github.com/HuskerMinion"
+        },
+        {
+          "username": "nuno407",
+          "url": "https://github.com/nuno407"
+        },
+        {
+          "username": "Uthrom",
+          "url": "https://github.com/Uthrom"
+        },
+        {
+          "username": "tioan",
+          "url": "https://github.com/tioan"
+        },
+        {
+          "username": "miraassist",
+          "url": "https://github.com/miraassist"
+        }
+      ],
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "contributors": [
+        {
+          "username": "The3seus",
+          "url": "https://github.com/The3seus"
+        },
+        {
+          "username": "HiveForensicsAI",
+          "url": "https://github.com/HiveForensicsAI"
+        },
+        {
+          "username": "newgodev",
+          "url": "https://github.com/newgodev"
+        },
+        {
+          "username": "mahdikarray",
+          "url": "https://github.com/mahdikarray"
+        },
+        {
+          "username": "Bxsi-ai",
+          "url": "https://github.com/Bxsi-ai"
+        }
+      ],
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Italy",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "The3seus: location=Rome Italy"
+      ]
+    },
+    {
+      "repository_name": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "contributors": [
+        {
+          "username": "mrin9",
+          "url": "https://github.com/mrin9"
+        },
+        {
+          "username": "yigitkucuk",
+          "url": "https://github.com/yigitkucuk"
+        }
+      ],
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "contributors": [
+        {
+          "username": "ZhuLinsen",
+          "url": "https://github.com/ZhuLinsen"
+        },
+        {
+          "username": "massif-01",
+          "url": "https://github.com/massif-01"
+        },
+        {
+          "username": "freesme",
+          "url": "https://github.com/freesme"
+        },
+        {
+          "username": "Activer007",
+          "url": "https://github.com/Activer007"
+        },
+        {
+          "username": "birdxs",
+          "url": "https://github.com/birdxs"
+        }
+      ],
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "contributors": [
+        {
+          "username": "MengTo",
+          "url": "https://github.com/MengTo"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "codex",
+          "url": "https://github.com/codex"
+        }
+      ],
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "primary_language": "HTML",
+      "ai_agent_contributors": [
+        "claude",
+        "codex"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    }
+  ]
+}
