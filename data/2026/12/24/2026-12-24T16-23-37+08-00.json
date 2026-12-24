@@ -1,0 +1,802 @@
+{
+  "fetched_at": "2026-12-24T16:23:37+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 23,
+  "ai_agent_project_count": 8,
+  "ai_agent_project_ratio": 0.3478,
+  "repositories": [
+    {
+      "repository_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "contributors": [
+        {
+          "username": "harupy",
+          "url": "https://github.com/harupy"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "B-Step62",
+          "url": "https://github.com/B-Step62"
+        }
+      ],
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Japan",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "harupy: location=Japan",
+        "B-Step62: location=Tokyo / Japan"
+      ]
+    },
+    {
+      "repository_name": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "contributors": [
+        {
+          "username": "samuelcolvin",
+          "url": "https://github.com/samuelcolvin"
+        },
+        {
+          "username": "Viicos",
+          "url": "https://github.com/Viicos"
+        },
+        {
+          "username": "sydney-runkle",
+          "url": "https://github.com/sydney-runkle"
+        },
+        {
+          "username": "dmontagu",
+          "url": "https://github.com/dmontagu"
+        }
+      ],
+      "description": "Data validation using Python type hints",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "samuelcolvin: location=London, United Kingdom"
+      ]
+    },
+    {
+      "repository_name": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "contributors": [
+        {
+          "username": "mjsax",
+          "url": "https://github.com/mjsax"
+        },
+        {
+          "username": "ijuma",
+          "url": "https://github.com/ijuma"
+        },
+        {
+          "username": "hachikuji",
+          "url": "https://github.com/hachikuji"
+        },
+        {
+          "username": "dajac",
+          "url": "https://github.com/dajac"
+        },
+        {
+          "username": "guozhangwang",
+          "url": "https://github.com/guozhangwang"
+        }
+      ],
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "primary_language": "Java",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "contributors": [
+        {
+          "username": "ryansolid",
+          "url": "https://github.com/ryansolid"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "brenelz",
+          "url": "https://github.com/brenelz"
+        }
+      ],
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "contributors": [
+        {
+          "username": "Rich-Harris",
+          "url": "https://github.com/Rich-Harris"
+        },
+        {
+          "username": "dummdidumm",
+          "url": "https://github.com/dummdidumm"
+        },
+        {
+          "username": "Conduitry",
+          "url": "https://github.com/Conduitry"
+        },
+        {
+          "username": "trueadm",
+          "url": "https://github.com/trueadm"
+        }
+      ],
+      "description": "web development for the rest of us",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "Rich-Harris: location=NYC"
+      ]
+    },
+    {
+      "repository_name": "golang/go",
+      "url": "https://github.com/golang/go",
+      "contributors": [
+        {
+          "username": "rsc",
+          "url": "https://github.com/rsc"
+        },
+        {
+          "username": "griesemer",
+          "url": "https://github.com/griesemer"
+        },
+        {
+          "username": "robpike",
+          "url": "https://github.com/robpike"
+        },
+        {
+          "username": "ianlancetaylor",
+          "url": "https://github.com/ianlancetaylor"
+        },
+        {
+          "username": "bradfitz",
+          "url": "https://github.com/bradfitz"
+        }
+      ],
+      "description": "The Go programming language",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "ianlancetaylor: location=Berkeley, California, USA"
+      ]
+    },
+    {
+      "repository_name": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "contributors": [
+        {
+          "username": "trivialfis",
+          "url": "https://github.com/trivialfis"
+        },
+        {
+          "username": "tqchen",
+          "url": "https://github.com/tqchen"
+        },
+        {
+          "username": "chyunsu3",
+          "url": "https://github.com/chyunsu3"
+        },
+        {
+          "username": "RAMitchell",
+          "url": "https://github.com/RAMitchell"
+        },
+        {
+          "username": "pommedeterresautee",
+          "url": "https://github.com/pommedeterresautee"
+        }
+      ],
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "pommedeterresautee: location=Paris, France"
+      ]
+    },
+    {
+      "repository_name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "vllm-agent",
+          "url": "https://github.com/vllm-agent"
+        },
+        {
+          "username": "DarkLight1337",
+          "url": "https://github.com/DarkLight1337"
+        },
+        {
+          "username": "codex",
+          "url": "https://github.com/codex"
+        },
+        {
+          "username": "mgoin",
+          "url": "https://github.com/mgoin"
+        }
+      ],
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude",
+        "codex"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Hong Kong",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "DarkLight1337: location=Hong Kong"
+      ]
+    },
+    {
+      "repository_name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "contributors": [
+        {
+          "username": "janober",
+          "url": "https://github.com/janober"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ivov",
+          "url": "https://github.com/ivov"
+        },
+        {
+          "username": "netroy",
+          "url": "https://github.com/netroy"
+        },
+        {
+          "username": "RicardoE105",
+          "url": "https://github.com/RicardoE105"
+        }
+      ],
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "contributors": [
+        {
+          "username": "zcbenz",
+          "url": "https://github.com/zcbenz"
+        },
+        {
+          "username": "kevinsawicki",
+          "url": "https://github.com/kevinsawicki"
+        },
+        {
+          "username": "codebytere",
+          "url": "https://github.com/codebytere"
+        },
+        {
+          "username": "MarshallOfSound",
+          "url": "https://github.com/MarshallOfSound"
+        },
+        {
+          "username": "nornagon",
+          "url": "https://github.com/nornagon"
+        }
+      ],
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Japan",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "zcbenz: location=Japan"
+      ]
+    },
+    {
+      "repository_name": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "contributors": [
+        {
+          "username": "nzakas",
+          "url": "https://github.com/nzakas"
+        },
+        {
+          "username": "mdjermanovic",
+          "url": "https://github.com/mdjermanovic"
+        },
+        {
+          "username": "ilyavolodin",
+          "url": "https://github.com/ilyavolodin"
+        },
+        {
+          "username": "not-an-aardvark",
+          "url": "https://github.com/not-an-aardvark"
+        },
+        {
+          "username": "mysticatea",
+          "url": "https://github.com/mysticatea"
+        }
+      ],
+      "description": "Find and fix problems in your JavaScript code.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "not-an-aardvark: location=New York, NY"
+      ]
+    },
+    {
+      "repository_name": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "contributors": [
+        {
+          "username": "ruvnet",
+          "url": "https://github.com/ruvnet"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "proffesor-for-testing",
+          "url": "https://github.com/proffesor-for-testing"
+        },
+        {
+          "username": "aepod",
+          "url": "https://github.com/aepod"
+        }
+      ],
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "contributors": [
+        {
+          "username": "bep",
+          "url": "https://github.com/bep"
+        },
+        {
+          "username": "jmooring",
+          "url": "https://github.com/jmooring"
+        },
+        {
+          "username": "spf13",
+          "url": "https://github.com/spf13"
+        },
+        {
+          "username": "anthonyfok",
+          "url": "https://github.com/anthonyfok"
+        }
+      ],
+      "description": "The world’s fastest framework for building websites.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "spf13: location=NYC"
+      ]
+    },
+    {
+      "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "viettranx",
+          "url": "https://github.com/viettranx"
+        },
+        {
+          "username": "mrgoonie",
+          "url": "https://github.com/mrgoonie"
+        },
+        {
+          "username": "clark-cant",
+          "url": "https://github.com/clark-cant"
+        },
+        {
+          "username": "fivvvvvv",
+          "url": "https://github.com/fivvvvvv"
+        }
+      ],
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "contributors": [
+        {
+          "username": "erh",
+          "url": "https://github.com/erh"
+        },
+        {
+          "username": "dwight",
+          "url": "https://github.com/dwight"
+        },
+        {
+          "username": "benety",
+          "url": "https://github.com/benety"
+        },
+        {
+          "username": "astaple",
+          "url": "https://github.com/astaple"
+        },
+        {
+          "username": "RedBeard0531",
+          "url": "https://github.com/RedBeard0531"
+        }
+      ],
+      "description": "The MongoDB Database",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "erh: location=New York, NY",
+        "dwight: location=NY"
+      ]
+    },
+    {
+      "repository_name": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "contributors": [
+        {
+          "username": "stianst",
+          "url": "https://github.com/stianst"
+        },
+        {
+          "username": "patriot1burke",
+          "url": "https://github.com/patriot1burke"
+        },
+        {
+          "username": "mposolda",
+          "url": "https://github.com/mposolda"
+        },
+        {
+          "username": "edewit",
+          "url": "https://github.com/edewit"
+        }
+      ],
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "primary_language": "Java",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "contributors": [
+        {
+          "username": "kalil0321",
+          "url": "https://github.com/kalil0321"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "johnson020202",
+          "url": "https://github.com/johnson020202"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "itzzdev09",
+          "url": "https://github.com/itzzdev09"
+        }
+      ],
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "contributors": [
+        {
+          "username": "samsat701",
+          "url": "https://github.com/samsat701"
+        },
+        {
+          "username": "abhipi",
+          "url": "https://github.com/abhipi"
+        },
+        {
+          "username": "ljoenvidia",
+          "url": "https://github.com/ljoenvidia"
+        },
+        {
+          "username": "samirn-dev",
+          "url": "https://github.com/samirn-dev"
+        },
+        {
+          "username": "sanjsomayajula",
+          "url": "https://github.com/sanjsomayajula"
+        }
+      ],
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "contributors": [
+        {
+          "username": "badlogic",
+          "url": "https://github.com/badlogic"
+        },
+        {
+          "username": "mitsuhiko",
+          "url": "https://github.com/mitsuhiko"
+        },
+        {
+          "username": "christianklotz",
+          "url": "https://github.com/christianklotz"
+        },
+        {
+          "username": "davidbrai",
+          "url": "https://github.com/davidbrai"
+        },
+        {
+          "username": "cristinaponcela",
+          "url": "https://github.com/cristinaponcela"
+        }
+      ],
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "christianklotz: location=London"
+      ]
+    },
+    {
+      "repository_name": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "contributors": [
+        {
+          "username": "ChiragAgg5k",
+          "url": "https://github.com/ChiragAgg5k"
+        },
+        {
+          "username": "eldadfux",
+          "url": "https://github.com/eldadfux"
+        },
+        {
+          "username": "abnegate",
+          "url": "https://github.com/abnegate"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "HarshMN2345",
+          "url": "https://github.com/HarshMN2345"
+        }
+      ],
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "contributors": [
+        {
+          "username": "lizhengfeng101",
+          "url": "https://github.com/lizhengfeng101"
+        },
+        {
+          "username": "wu21-web",
+          "url": "https://github.com/wu21-web"
+        },
+        {
+          "username": "chethanuk",
+          "url": "https://github.com/chethanuk"
+        },
+        {
+          "username": "Qiyuanqiii",
+          "url": "https://github.com/Qiyuanqiii"
+        },
+        {
+          "username": "stay-foolish-forever",
+          "url": "https://github.com/stay-foolish-forever"
+        }
+      ],
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "chethanuk: location=London"
+      ]
+    },
+    {
+      "repository_name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "contributors": [
+        {
+          "username": "mrdoob",
+          "url": "https://github.com/mrdoob"
+        },
+        {
+          "username": "Mugen87",
+          "url": "https://github.com/Mugen87"
+        },
+        {
+          "username": "sunag",
+          "url": "https://github.com/sunag"
+        },
+        {
+          "username": "alteredq",
+          "url": "https://github.com/alteredq"
+        },
+        {
+          "username": "WestLangley",
+          "url": "https://github.com/WestLangley"
+        }
+      ],
+      "description": "JavaScript 3D Library.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "contributors": [
+        {
+          "username": "evanw",
+          "url": "https://github.com/evanw"
+        },
+        {
+          "username": "rtsao",
+          "url": "https://github.com/rtsao"
+        },
+        {
+          "username": "magic-akari",
+          "url": "https://github.com/magic-akari"
+        },
+        {
+          "username": "jridgewell",
+          "url": "https://github.com/jridgewell"
+        },
+        {
+          "username": "viankakrisna",
+          "url": "https://github.com/viankakrisna"
+        }
+      ],
+      "description": "An extremely fast bundler for the web",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "rtsao: location=San Francisco, USA",
+        "jridgewell: location=New York, NY"
+      ]
+    }
+  ]
+}
