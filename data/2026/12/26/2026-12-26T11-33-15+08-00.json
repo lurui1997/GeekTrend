@@ -1,0 +1,522 @@
+{
+  "fetched_at": "2026-12-26T11:33:15+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 15,
+  "ai_agent_project_count": 11,
+  "ai_agent_project_ratio": 0.7333,
+  "repositories": [
+    {
+      "repository_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "contributors": [
+        {
+          "username": "Thysrael",
+          "url": "https://github.com/Thysrael"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "SanderYaz",
+          "url": "https://github.com/SanderYaz"
+        }
+      ],
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Turkey",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "SanderYaz: location=Istanbul"
+      ]
+    },
+    {
+      "repository_name": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "contributors": [
+        {
+          "username": "ccch1mneyyy",
+          "url": "https://github.com/ccch1mneyyy"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "zasx77771",
+          "url": "https://github.com/zasx77771"
+        },
+        {
+          "username": "HuanLinOTO",
+          "url": "https://github.com/HuanLinOTO"
+        }
+      ],
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "primary_language": "Dart",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "contributors": [
+        {
+          "username": "philschmid",
+          "url": "https://github.com/philschmid"
+        },
+        {
+          "username": "genevieve-h",
+          "url": "https://github.com/genevieve-h"
+        },
+        {
+          "username": "bebechien",
+          "url": "https://github.com/bebechien"
+        },
+        {
+          "username": "ASCCJR",
+          "url": "https://github.com/ASCCJR"
+        }
+      ],
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "contributors": [
+        {
+          "username": "lizhengfeng101",
+          "url": "https://github.com/lizhengfeng101"
+        },
+        {
+          "username": "wu21-web",
+          "url": "https://github.com/wu21-web"
+        },
+        {
+          "username": "chethanuk",
+          "url": "https://github.com/chethanuk"
+        },
+        {
+          "username": "Qiyuanqiii",
+          "url": "https://github.com/Qiyuanqiii"
+        },
+        {
+          "username": "stay-foolish-forever",
+          "url": "https://github.com/stay-foolish-forever"
+        }
+      ],
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "chethanuk: location=London"
+      ]
+    },
+    {
+      "repository_name": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "contributors": [
+        {
+          "username": "harupy",
+          "url": "https://github.com/harupy"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "B-Step62",
+          "url": "https://github.com/B-Step62"
+        }
+      ],
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Japan",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "harupy: location=Japan",
+        "B-Step62: location=Tokyo / Japan"
+      ]
+    },
+    {
+      "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "viettranx",
+          "url": "https://github.com/viettranx"
+        },
+        {
+          "username": "mrgoonie",
+          "url": "https://github.com/mrgoonie"
+        },
+        {
+          "username": "clark-cant",
+          "url": "https://github.com/clark-cant"
+        },
+        {
+          "username": "fivvvvvv",
+          "url": "https://github.com/fivvvvvv"
+        }
+      ],
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "contributors": [
+        {
+          "username": "kalil0321",
+          "url": "https://github.com/kalil0321"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "johnson020202",
+          "url": "https://github.com/johnson020202"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "itzzdev09",
+          "url": "https://github.com/itzzdev09"
+        }
+      ],
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "contributors": [
+        {
+          "username": "Gamer92000",
+          "url": "https://github.com/Gamer92000"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "baudneo",
+          "url": "https://github.com/baudneo"
+        },
+        {
+          "username": "Nt-f",
+          "url": "https://github.com/Nt-f"
+        },
+        {
+          "username": "Mongey",
+          "url": "https://github.com/Mongey"
+        }
+      ],
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "primary_language": "C",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "ccch1mneyyy/dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "contributors": [
+        {
+          "username": "ccch1mneyyy",
+          "url": "https://github.com/ccch1mneyyy"
+        },
+        {
+          "username": "CikeSeven",
+          "url": "https://github.com/CikeSeven"
+        },
+        {
+          "username": "T-Auto",
+          "url": "https://github.com/T-Auto"
+        },
+        {
+          "username": "Nagi-ovo",
+          "url": "https://github.com/Nagi-ovo"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "Nagi-ovo: location=London"
+      ]
+    },
+    {
+      "repository_name": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "contributors": [
+        {
+          "username": "samuelcolvin",
+          "url": "https://github.com/samuelcolvin"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "davidhewitt",
+          "url": "https://github.com/davidhewitt"
+        },
+        {
+          "username": "rewitt94",
+          "url": "https://github.com/rewitt94"
+        },
+        {
+          "username": "jaheba",
+          "url": "https://github.com/jaheba"
+        }
+      ],
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "samuelcolvin: location=London, United Kingdom",
+        "davidhewitt: location=Oxford, UK"
+      ]
+    },
+    {
+      "repository_name": "armanlife/arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "contributors": [
+        {
+          "username": "armanlife",
+          "url": "https://github.com/armanlife"
+        },
+        {
+          "username": "EVOL-ution",
+          "url": "https://github.com/EVOL-ution"
+        },
+        {
+          "username": "hosni",
+          "url": "https://github.com/hosni"
+        },
+        {
+          "username": "mehdichamani",
+          "url": "https://github.com/mehdichamani"
+        },
+        {
+          "username": "EbiDevSharp",
+          "url": "https://github.com/EbiDevSharp"
+        }
+      ],
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "contributors": [
+        {
+          "username": "AbhinRustagi",
+          "url": "https://github.com/AbhinRustagi"
+        },
+        {
+          "username": "i-subham23",
+          "url": "https://github.com/i-subham23"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ankit-thesys",
+          "url": "https://github.com/ankit-thesys"
+        },
+        {
+          "username": "zahlekhan",
+          "url": "https://github.com/zahlekhan"
+        }
+      ],
+      "description": "The Open Standard for Generative UI",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "contributors": [
+        {
+          "username": "ishaan-jaff",
+          "url": "https://github.com/ishaan-jaff"
+        },
+        {
+          "username": "mateo-berri",
+          "url": "https://github.com/mateo-berri"
+        },
+        {
+          "username": "yuneng-berri",
+          "url": "https://github.com/yuneng-berri"
+        },
+        {
+          "username": "Sameerlite",
+          "url": "https://github.com/Sameerlite"
+        }
+      ],
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "contributors": [
+        {
+          "username": "0x0funky",
+          "url": "https://github.com/0x0funky"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "contributors": [
+        {
+          "username": "juliusmarminge",
+          "url": "https://github.com/juliusmarminge"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "maria-rcks",
+          "url": "https://github.com/maria-rcks"
+        },
+        {
+          "username": "t3dotgg",
+          "url": "https://github.com/t3dotgg"
+        },
+        {
+          "username": "only21mil",
+          "url": "https://github.com/only21mil"
+        }
+      ],
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    }
+  ]
+}
