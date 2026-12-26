@@ -1,0 +1,488 @@
+{
+  "fetched_at": "2026-12-26T18:41:05+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 14,
+  "ai_agent_project_count": 9,
+  "ai_agent_project_ratio": 0.6429,
+  "repositories": [
+    {
+      "repository_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "contributors": [
+        {
+          "username": "0x0funky",
+          "url": "https://github.com/0x0funky"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "viettranx",
+          "url": "https://github.com/viettranx"
+        },
+        {
+          "username": "mrgoonie",
+          "url": "https://github.com/mrgoonie"
+        },
+        {
+          "username": "clark-cant",
+          "url": "https://github.com/clark-cant"
+        },
+        {
+          "username": "fivvvvvv",
+          "url": "https://github.com/fivvvvvv"
+        }
+      ],
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "contributors": [
+        {
+          "username": "Mizux",
+          "url": "https://github.com/Mizux"
+        },
+        {
+          "username": "lperron",
+          "url": "https://github.com/lperron"
+        },
+        {
+          "username": "gchatelet",
+          "url": "https://github.com/gchatelet"
+        },
+        {
+          "username": "sgatto",
+          "url": "https://github.com/sgatto"
+        },
+        {
+          "username": "furnon",
+          "url": "https://github.com/furnon"
+        }
+      ],
+      "description": "Google's Operations Research tools:",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "Mizux: location=Tours, France",
+        "lperron: location=Paris, France",
+        "gchatelet: location=Paris, France"
+      ]
+    },
+    {
+      "repository_name": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "contributors": [
+        {
+          "username": "kalil0321",
+          "url": "https://github.com/kalil0321"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "johnson020202",
+          "url": "https://github.com/johnson020202"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "itzzdev09",
+          "url": "https://github.com/itzzdev09"
+        }
+      ],
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "contributors": [
+        {
+          "username": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ashwin-ant",
+          "url": "https://github.com/ashwin-ant"
+        },
+        {
+          "username": "mhegazy",
+          "url": "https://github.com/mhegazy"
+        },
+        {
+          "username": "ltawfik",
+          "url": "https://github.com/ltawfik"
+        }
+      ],
+      "description": null,
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "contributors": [
+        {
+          "username": "AbhinRustagi",
+          "url": "https://github.com/AbhinRustagi"
+        },
+        {
+          "username": "i-subham23",
+          "url": "https://github.com/i-subham23"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "ankit-thesys",
+          "url": "https://github.com/ankit-thesys"
+        },
+        {
+          "username": "zahlekhan",
+          "url": "https://github.com/zahlekhan"
+        }
+      ],
+      "description": "The Open Standard for Generative UI",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "contributors": [
+        {
+          "username": "lizhengfeng101",
+          "url": "https://github.com/lizhengfeng101"
+        },
+        {
+          "username": "wu21-web",
+          "url": "https://github.com/wu21-web"
+        },
+        {
+          "username": "chethanuk",
+          "url": "https://github.com/chethanuk"
+        },
+        {
+          "username": "Qiyuanqiii",
+          "url": "https://github.com/Qiyuanqiii"
+        },
+        {
+          "username": "stay-foolish-forever",
+          "url": "https://github.com/stay-foolish-forever"
+        }
+      ],
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United Kingdom",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "chethanuk: location=London"
+      ]
+    },
+    {
+      "repository_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "contributors": [
+        {
+          "username": "philschmid",
+          "url": "https://github.com/philschmid"
+        },
+        {
+          "username": "genevieve-h",
+          "url": "https://github.com/genevieve-h"
+        },
+        {
+          "username": "bebechien",
+          "url": "https://github.com/bebechien"
+        },
+        {
+          "username": "ASCCJR",
+          "url": "https://github.com/ASCCJR"
+        }
+      ],
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
+      "contributors": [
+        {
+          "username": "nik13",
+          "url": "https://github.com/nik13"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "commitPirate",
+          "url": "https://github.com/commitPirate"
+        },
+        {
+          "username": "NVJKKartik",
+          "url": "https://github.com/NVJKKartik"
+        },
+        {
+          "username": "khushalsonawat",
+          "url": "https://github.com/khushalsonawat"
+        }
+      ],
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "India",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "khushalsonawat: location=Bangalore"
+      ]
+    },
+    {
+      "repository_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "sergebulaev",
+          "url": "https://github.com/sergebulaev"
+        },
+        {
+          "username": "Prasadkurapati",
+          "url": "https://github.com/Prasadkurapati"
+        }
+      ],
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "contributors": [
+        {
+          "username": "cixzhang",
+          "url": "https://github.com/cixzhang"
+        },
+        {
+          "username": "josephfarina",
+          "url": "https://github.com/josephfarina"
+        },
+        {
+          "username": "rubyycheung",
+          "url": "https://github.com/rubyycheung"
+        },
+        {
+          "username": "vjeux",
+          "url": "https://github.com/vjeux"
+        }
+      ],
+      "description": "An open source design system that's fully customizable and agent ready",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "contributors": [
+        {
+          "username": "RxinnotRstar",
+          "url": "https://github.com/RxinnotRstar"
+        },
+        {
+          "username": "xyss415",
+          "url": "https://github.com/xyss415"
+        },
+        {
+          "username": "BUGDey",
+          "url": "https://github.com/BUGDey"
+        },
+        {
+          "username": "huangguiniab",
+          "url": "https://github.com/huangguiniab"
+        },
+        {
+          "username": "Arctic-Ice67",
+          "url": "https://github.com/Arctic-Ice67"
+        }
+      ],
+      "description": "收录某些奇怪的视频。",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "contributors": [
+        {
+          "username": "myhloli",
+          "url": "https://github.com/myhloli"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Sidney233",
+          "url": "https://github.com/Sidney233"
+        },
+        {
+          "username": "dt-yy",
+          "url": "https://github.com/dt-yy"
+        }
+      ],
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "myhloli: location=Shanghai",
+        "Sidney233: location=3663 Zhongshan Road North, Shanghai, China"
+      ]
+    },
+    {
+      "repository_name": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "agegr",
+          "url": "https://github.com/agegr"
+        },
+        {
+          "username": "shani-singh1",
+          "url": "https://github.com/shani-singh1"
+        },
+        {
+          "username": "Zhangs-11",
+          "url": "https://github.com/Zhangs-11"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ],
+      "description": "Web UI for the pi coding agent",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "agegr: location=United States"
+      ]
+    }
+  ]
+}
