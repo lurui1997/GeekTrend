@@ -84,8 +84,12 @@ class GitHubProfileClient:
                 timeout=REQUEST_TIMEOUT_SECONDS,
             )
             response.raise_for_status()
-            payload: dict[str, Any] = response.json()
+            payload: Any = response.json()
         except (requests.RequestException, ValueError):
+            return None
+        if not isinstance(payload, dict):
+            # A successful response that is not a user object (for example a
+            # JSON array from a proxy) carries no profile signal.
             return None
         return Profile(
             username=username,
