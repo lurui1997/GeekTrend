@@ -65,3 +65,20 @@ def test_module_boundary_exits_with_main_result(monkeypatch: pytest.MonkeyPatch)
         runpy.run_module("geektrend.cli", run_name="__main__")
 
     assert caught.value.code == 0
+
+
+def test_version_flag_prints_package_version_without_collecting(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    from geektrend import __version__
+
+    def unexpected(root: Path) -> Path:
+        raise AssertionError("collection must not run for --version")
+
+    monkeypatch.setattr(cli, "collect", unexpected)
+
+    with pytest.raises(SystemExit) as exit_info:
+        cli.main(["--version"])
+
+    assert exit_info.value.code == 0
+    assert capsys.readouterr().out == f"geektrend {__version__}\n"
