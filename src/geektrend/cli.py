@@ -5,11 +5,19 @@ import sys
 from pathlib import Path
 from typing import Sequence
 
+from geektrend import __version__
 from geektrend.collector import CollectionError, collect
 
 
 def _parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description="Collect a GitHub Trending snapshot.")
+    parser = argparse.ArgumentParser(
+        prog="geektrend", description="Collect a GitHub Trending snapshot."
+    )
+    parser.add_argument(
+        "--version",
+        action="version",
+        version=f"%(prog)s {__version__}",
+    )
     parser.add_argument(
         "--output-root",
         type=Path,
