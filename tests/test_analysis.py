@@ -101,3 +101,40 @@ def test_github_profile_client_returns_none_on_request_failure() -> None:
     client = GitHubProfileClient(session=RaisingSession())  # type: ignore[arg-type]
 
     assert client.profile("octo") is None
+
+
+class JsonSession:
+    def __init__(self, payload: object) -> None:
+        self.payload = payload
+
+    def get(self, *args: object, **kwargs: object) -> object:
+        return JsonResponse(self.payload)
+
+
+class JsonResponse:
+    def __init__(self, payload: object) -> None:
+        self.payload = payload
+
+    def raise_for_status(self) -> None:
+        return None
+
+    def json(self) -> object:
+        return self.payload
+
+
+def test_github_profile_client_returns_none_for_non_object_json() -> None:
+    for payload in ([{"login": "octo"}], "octo", None, 3):
+        client = GitHubProfileClient(session=JsonSession(payload), token="")  # type: ignore[arg-type]
+
+        assert client.profile("octo") is None
+
+
+def test_github_profile_client_reads_object_json() -> None:
+    client = GitHubProfileClient(
+        session=JsonSession({"location": " Beijing ", "company": "", "bio": None}),  # type: ignore[arg-type]
+        token="",
+    )
+
+    assert client.profile("octo") == Profile(
+        username="octo", location="Beijing", company=None, bio=None
+    )
