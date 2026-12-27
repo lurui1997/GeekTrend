@@ -11,8 +11,16 @@ from typing import Any
 def load_snapshots(data_root: Path) -> list[tuple[Path, dict[str, Any]]]:
     snapshots: list[tuple[Path, dict[str, Any]]] = []
     for path in sorted(data_root.rglob("*.json")):
-        with path.open(encoding="utf-8") as source:
-            payload = json.load(source)
+        try:
+            with path.open(encoding="utf-8") as source:
+                payload = json.load(source)
+        except json.JSONDecodeError as error:
+            raise ValueError(
+                f"snapshot {path} is not valid JSON: {error.msg} "
+                f"(line {error.lineno}, column {error.colno})"
+            ) from error
+        except UnicodeDecodeError as error:
+            raise ValueError(f"snapshot {path} is not valid UTF-8") from error
         if isinstance(payload, dict) and isinstance(payload.get("repositories"), list):
             snapshots.append((path, payload))
     return snapshots
@@ -143,7 +151,11 @@ def main() -> None:
     parser.add_argument("--data-root", type=Path, default=Path("data"))
     parser.add_argument("--output", type=Path, default=Path("site/data/summary.json"))
     args = parser.parse_args()
-    write_summary(build_summary(args.data_root), args.output)
+    try:
+        summary = build_summary(args.data_root)
+    except ValueError as error:
+        parser.exit(1, f"error: {error}\n")
+    write_summary(summary, args.output)
 
 
 if __name__ == "__main__":

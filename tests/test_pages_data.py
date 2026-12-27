@@ -1,7 +1,10 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+
+import pytest
 
 from scripts.build_pages_data import build_summary, write_summary
 
@@ -96,3 +99,35 @@ def test_write_summary_creates_parent_directory(tmp_path: Path) -> None:
     write_summary({"snapshot_count": 0}, output)
 
     assert json.loads(output.read_text(encoding="utf-8")) == {"snapshot_count": 0}
+
+
+def test_load_snapshots_names_the_file_when_json_is_invalid(tmp_path: Path) -> None:
+    from scripts.build_pages_data import load_snapshots
+
+    broken = tmp_path / "2026" / "07" / "13" / "broken.json"
+    broken.parent.mkdir(parents=True)
+    broken.write_text("{bad", encoding="utf-8")
+
+    with pytest.raises(ValueError, match=r"broken\.json is not valid JSON"):
+        load_snapshots(tmp_path)
+
+
+def test_main_reports_invalid_snapshot_without_traceback(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    import scripts.build_pages_data as pages
+
+    broken = tmp_path / "broken.json"
+    broken.write_text("{bad", encoding="utf-8")
+    output = tmp_path / "out" / "summary.json"
+    argv = sys.argv
+    sys.argv = ["build_pages_data.py", "--data-root", str(tmp_path), "--output", str(output)]
+    try:
+        with pytest.raises(SystemExit) as exit_info:
+            pages.main()
+    finally:
+        sys.argv = argv
+
+    assert exit_info.value.code == 1
+    assert "broken.json is not valid JSON" in capsys.readouterr().err
+    assert not output.exists()
