@@ -131,3 +131,26 @@ def test_main_reports_invalid_snapshot_without_traceback(
     assert exit_info.value.code == 1
     assert "broken.json is not valid JSON" in capsys.readouterr().err
     assert not output.exists()
+
+
+def test_build_summary_skips_repository_entries_that_are_not_objects(tmp_path: Path) -> None:
+    snapshot = tmp_path / "snap.json"
+    snapshot.write_text(
+        json.dumps(
+            {
+                "fetched_at": "2026-12-28T00:00:00+08:00",
+                "repository_count": 1,
+                "repositories": [
+                    "bad",
+                    {
+                        "repository_name": "a/b",
+                        "origin_country": "China",
+                        "ai_agent_contributors": ["codex"],
+                    },
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+    summary = build_summary(tmp_path)
+    assert [item["repository_name"] for item in summary["latest_repositories"]] == ["a/b"]
