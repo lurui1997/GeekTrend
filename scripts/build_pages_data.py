@@ -48,6 +48,7 @@ def build_summary(data_root: Path) -> dict[str, Any]:
     latest_repositories = [
         _repository_summary(repository)
         for repository in latest_payload.get("repositories", [])
+        if isinstance(repository, dict)
     ]
 
     return {
