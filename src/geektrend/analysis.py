@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 from collections import Counter
 from collections.abc import Callable, Sequence
 from dataclasses import dataclass
@@ -199,6 +200,11 @@ def _optional_string(value: object) -> str | None:
     return None
 
 
+def _contains_location(normalized: str, needle: str) -> bool:
+    keyword = re.escape(needle.strip())
+    return re.search(rf"(?<![a-z0-9]){keyword}(?![a-z0-9])", normalized) is not None
+
+
 def _country_from_profile(profile: Profile) -> tuple[str | None, str | None]:
     fields = (
         ("location", profile.location),
@@ -210,6 +216,6 @@ def _country_from_profile(profile: Profile) -> tuple[str | None, str | None]:
             continue
         normalized = f" {value.casefold()} "
         for needle, country in LOCATION_COUNTRIES:
-            if needle in normalized:
+            if _contains_location(normalized, needle):
                 return country, f"{field_name}={value}"
     return None, None
