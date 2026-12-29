@@ -1,0 +1,377 @@
+{
+  "fetched_at": "2026-12-29T12:03:11+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 11,
+  "ai_agent_project_count": 8,
+  "ai_agent_project_ratio": 0.7273,
+  "repositories": [
+    {
+      "repository_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "contributors": [
+        {
+          "username": "0x0funky",
+          "url": "https://github.com/0x0funky"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "contributors": [
+        {
+          "username": "Thysrael",
+          "url": "https://github.com/Thysrael"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "username": "AdithyanandanArun",
+          "url": "https://github.com/AdithyanandanArun"
+        },
+        {
+          "username": "arjunbattula17",
+          "url": "https://github.com/arjunbattula17"
+        }
+      ],
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "arjunbattula17: location=USA"
+      ]
+    },
+    {
+      "repository_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "contributors": [
+        {
+          "username": "thisnick",
+          "url": "https://github.com/thisnick"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "teest114514",
+          "url": "https://github.com/teest114514"
+        },
+        {
+          "username": "muzi-xiaoren",
+          "url": "https://github.com/muzi-xiaoren"
+        }
+      ],
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "contributors": [
+        {
+          "username": "PurpleCHOIms",
+          "url": "https://github.com/PurpleCHOIms"
+        },
+        {
+          "username": "NetVar1337",
+          "url": "https://github.com/NetVar1337"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "Autonomous Hacking Agent for Red Team",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "contributors": [
+        {
+          "username": "shi-eric",
+          "url": "https://github.com/shi-eric"
+        },
+        {
+          "username": "mmacklin",
+          "url": "https://github.com/mmacklin"
+        },
+        {
+          "username": "christophercrouzet",
+          "url": "https://github.com/christophercrouzet"
+        },
+        {
+          "username": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "username": "c0d1f1ed",
+          "url": "https://github.com/c0d1f1ed"
+        }
+      ],
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "lusor-ai/lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "contributors": [
+        {
+          "username": "jethlo",
+          "url": "https://github.com/jethlo"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "alyssamascarinas023-collab",
+          "url": "https://github.com/alyssamascarinas023-collab"
+        },
+        {
+          "username": "GtaV121VatG",
+          "url": "https://github.com/GtaV121VatG"
+        }
+      ],
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "contributors": [
+        {
+          "username": "Mizux",
+          "url": "https://github.com/Mizux"
+        },
+        {
+          "username": "lperron",
+          "url": "https://github.com/lperron"
+        },
+        {
+          "username": "gchatelet",
+          "url": "https://github.com/gchatelet"
+        },
+        {
+          "username": "sgatto",
+          "url": "https://github.com/sgatto"
+        },
+        {
+          "username": "furnon",
+          "url": "https://github.com/furnon"
+        }
+      ],
+      "description": "Google's Operations Research tools:",
+      "primary_language": "C++",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "France",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "Mizux: location=Tours, France",
+        "lperron: location=Paris, France",
+        "gchatelet: location=Paris, France"
+      ]
+    },
+    {
+      "repository_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "contributors": [
+        {
+          "username": "yushui2022",
+          "url": "https://github.com/yushui2022"
+        },
+        {
+          "username": "Yeadon8888",
+          "url": "https://github.com/Yeadon8888"
+        },
+        {
+          "username": "ferqis",
+          "url": "https://github.com/ferqis"
+        },
+        {
+          "username": "yichen11818",
+          "url": "https://github.com/yichen11818"
+        },
+        {
+          "username": "sergiobuilds",
+          "url": "https://github.com/sergiobuilds"
+        }
+      ],
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Hong Kong",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "yushui2022: location=Hong Kong"
+      ]
+    },
+    {
+      "repository_name": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "contributors": [
+        {
+          "username": "Panniantong",
+          "url": "https://github.com/Panniantong"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "LohseZSai",
+          "url": "https://github.com/LohseZSai"
+        },
+        {
+          "username": "remote-controlled-man",
+          "url": "https://github.com/remote-controlled-man"
+        },
+        {
+          "username": "nyxst4ck",
+          "url": "https://github.com/nyxst4ck"
+        }
+      ],
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "Hong Kong",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "remote-controlled-man: location=Hong Kong"
+      ]
+    },
+    {
+      "repository_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "contributors": [
+        {
+          "username": "myhloli",
+          "url": "https://github.com/myhloli"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Sidney233",
+          "url": "https://github.com/Sidney233"
+        },
+        {
+          "username": "dt-yy",
+          "url": "https://github.com/dt-yy"
+        }
+      ],
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "myhloli: location=Shanghai",
+        "Sidney233: location=3663 Zhongshan Road North, Shanghai, China"
+      ]
+    },
+    {
+      "repository_name": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "contributors": [
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "sergebulaev",
+          "url": "https://github.com/sergebulaev"
+        },
+        {
+          "username": "Prasadkurapati",
+          "url": "https://github.com/Prasadkurapati"
+        }
+      ],
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    }
+  ]
+}
