@@ -154,8 +154,13 @@ def infer_origin(
     """Infer a repository origin from public contributor profile text."""
     owner = repository_name.split("/", maxsplit=1)[0]
     observations: list[tuple[str, str, str]] = []
+    seen: set[str] = set()
 
     for username in human_usernames:
+        key = username.lower()
+        if key in seen:
+            continue
+        seen.add(key)
         profile = profile_lookup(username)
         if profile is None:
             continue
