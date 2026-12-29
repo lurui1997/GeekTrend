@@ -84,11 +84,12 @@ def parse_trending(html: str) -> tuple[Repository, ...]:
             repository = _parse_card(card)
         except (ValidationError, ValueError) as error:
             raise ParseError(f"invalid repository card {index}: {error}") from error
-        if repository.repository_name in seen_names:
+        key = repository.repository_name.lower()
+        if key in seen_names:
             raise ParseError(
                 f"duplicate repository in card {index}: {repository.repository_name}"
             )
-        seen_names.add(repository.repository_name)
+        seen_names.add(key)
         repositories.append(repository)
 
     return tuple(repositories)
