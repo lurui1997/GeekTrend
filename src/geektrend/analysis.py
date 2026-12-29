@@ -219,7 +219,7 @@ def _country_from_profile(profile: Profile) -> tuple[str | None, str | None]:
     for field_name, value in fields:
         if not value:
             continue
-        normalized = f" {value.casefold()} "
+        normalized = f" {' '.join(value.casefold().split())} "
         for needle, country in LOCATION_COUNTRIES:
             if _contains_location(normalized, needle):
                 return country, f"{field_name}={value}"
