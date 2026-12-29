@@ -149,7 +149,7 @@ class Snapshot:
         if not all(isinstance(item, Repository) for item in self.repositories):
             raise ValidationError("repositories must contain Repository records")
 
-        names = [item.repository_name for item in self.repositories]
+        names = [item.repository_name.lower() for item in self.repositories]
         if len(names) != len(set(names)):
             raise ValidationError("repository_name values must be unique")
 
