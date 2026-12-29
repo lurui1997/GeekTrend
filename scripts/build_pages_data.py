@@ -116,11 +116,16 @@ def _repository_summary(repository: dict[str, Any]) -> dict[str, Any]:
 
 def _agent_leaderboard(repositories: list[dict[str, Any]]) -> list[dict[str, Any]]:
     counts: Counter[str] = Counter()
+    display_names: dict[str, str] = {}
     for repository in repositories:
+        seen: set[str] = set()
         for agent in repository["ai_agent_contributors"]:
-            counts[agent] += 1
+            key = agent.lower()
+            display_names.setdefault(key, agent)
+            seen.add(key)
+        counts.update(seen)
     return [
-        {"agent": agent, "project_count": count}
+        {"agent": display_names[agent], "project_count": count}
         for agent, count in counts.most_common()
     ]
 
