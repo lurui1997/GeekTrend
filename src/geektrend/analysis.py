@@ -116,11 +116,11 @@ def analyze_repositories(
 
     enriched: list[Repository] = []
     for repository in repositories:
-        ai_agents = tuple(
-            contributor.username
-            for contributor in repository.contributors
-            if _is_ai_agent(contributor.username)
-        )
+        unique_agents: dict[str, str] = {}
+        for contributor in repository.contributors:
+            if _is_ai_agent(contributor.username):
+                unique_agents.setdefault(contributor.username.lower(), contributor.username)
+        ai_agents = tuple(unique_agents.values())
         humans = [
             contributor.username
             for contributor in repository.contributors
