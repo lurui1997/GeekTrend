@@ -1,0 +1,563 @@
+{
+  "fetched_at": "2026-12-31T02:47:53+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 16,
+  "ai_agent_project_count": 9,
+  "ai_agent_project_ratio": 0.5625,
+  "repositories": [
+    {
+      "repository_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "contributors": [
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "poteto",
+          "url": "https://github.com/poteto"
+        },
+        {
+          "username": "sahasravellanki1",
+          "url": "https://github.com/sahasravellanki1"
+        },
+        {
+          "username": "djiang-jq",
+          "url": "https://github.com/djiang-jq"
+        },
+        {
+          "username": "minupalaniappan",
+          "url": "https://github.com/minupalaniappan"
+        }
+      ],
+      "description": "Cursor plugin specification and official plugins",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "contributors": [
+        {
+          "username": "0x0funky",
+          "url": "https://github.com/0x0funky"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "username": "AUMANSH",
+          "url": "https://github.com/AUMANSH"
+        },
+        {
+          "username": "KaustubhRai-89",
+          "url": "https://github.com/KaustubhRai-89"
+        }
+      ],
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "contributors": [
+        {
+          "username": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "joelhooks",
+          "url": "https://github.com/joelhooks"
+        }
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "contributors": [
+        {
+          "username": "Labmem-Zhouyx",
+          "url": "https://github.com/Labmem-Zhouyx"
+        },
+        {
+          "username": "a710128",
+          "url": "https://github.com/a710128"
+        },
+        {
+          "username": "bcsdcox",
+          "url": "https://github.com/bcsdcox"
+        },
+        {
+          "username": "liuxin99",
+          "url": "https://github.com/liuxin99"
+        },
+        {
+          "username": "VoxInstruct",
+          "url": "https://github.com/VoxInstruct"
+        }
+      ],
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "a710128: location=Beijing",
+        "liuxin99: company=Beijing Language and Culture Universty"
+      ]
+    },
+    {
+      "repository_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "contributors": [
+        {
+          "username": "pbakaus",
+          "url": "https://github.com/pbakaus"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "abdulwahabone",
+          "url": "https://github.com/abdulwahabone"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ],
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "contributors": [
+        {
+          "username": "PurpleCHOIms",
+          "url": "https://github.com/PurpleCHOIms"
+        },
+        {
+          "username": "NetVar1337",
+          "url": "https://github.com/NetVar1337"
+        },
+        {
+          "username": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        }
+      ],
+      "description": "Autonomous Hacking Agent for Red Team",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "contributors": [
+        {
+          "username": "cike8899",
+          "url": "https://github.com/cike8899"
+        },
+        {
+          "username": "KevinHuSh",
+          "url": "https://github.com/KevinHuSh"
+        },
+        {
+          "username": "JinHai-CN",
+          "url": "https://github.com/JinHai-CN"
+        },
+        {
+          "username": "chanx88",
+          "url": "https://github.com/chanx88"
+        },
+        {
+          "username": "wangq8",
+          "url": "https://github.com/wangq8"
+        }
+      ],
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "cike8899: location=shanghai",
+        "KevinHuSh: location=Shanghai, China",
+        "JinHai-CN: location=Shanghai"
+      ]
+    },
+    {
+      "repository_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "contributors": [
+        {
+          "username": "thisnick",
+          "url": "https://github.com/thisnick"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "teest114514",
+          "url": "https://github.com/teest114514"
+        },
+        {
+          "username": "muzi-xiaoren",
+          "url": "https://github.com/muzi-xiaoren"
+        }
+      ],
+      "description": "Paused. Updates: thisnick.me/updates",
+      "primary_language": "HTML",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "contributors": [
+        {
+          "username": "coreyhaines31",
+          "url": "https://github.com/coreyhaines31"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        },
+        {
+          "username": "ampagent",
+          "url": "https://github.com/ampagent"
+        },
+        {
+          "username": "aaronbeashel",
+          "url": "https://github.com/aaronbeashel"
+        }
+      ],
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "primary_language": "JavaScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "United States",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "coreyhaines31: location=San Diego"
+      ]
+    },
+    {
+      "repository_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "contributors": [
+        {
+          "username": "myhloli",
+          "url": "https://github.com/myhloli"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Sidney233",
+          "url": "https://github.com/Sidney233"
+        },
+        {
+          "username": "dt-yy",
+          "url": "https://github.com/dt-yy"
+        }
+      ],
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "myhloli: location=Shanghai",
+        "Sidney233: location=3663 Zhongshan Road North, Shanghai, China"
+      ]
+    },
+    {
+      "repository_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "contributors": [
+        {
+          "username": "mogery",
+          "url": "https://github.com/mogery"
+        },
+        {
+          "username": "nickscamara",
+          "url": "https://github.com/nickscamara"
+        },
+        {
+          "username": "rafaelsideguide",
+          "url": "https://github.com/rafaelsideguide"
+        },
+        {
+          "username": "abimaelmartell",
+          "url": "https://github.com/abimaelmartell"
+        }
+      ],
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "contributors": [
+        {
+          "username": "obra",
+          "url": "https://github.com/obra"
+        },
+        {
+          "username": "arittr",
+          "url": "https://github.com/arittr"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "clkao",
+          "url": "https://github.com/clkao"
+        },
+        {
+          "username": "arimu1",
+          "url": "https://github.com/arimu1"
+        }
+      ],
+      "description": "An agentic skills framework & software development methodology that works.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "contributors": [
+        {
+          "username": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Catnip202X",
+          "url": "https://github.com/Catnip202X"
+        },
+        {
+          "username": "steppergg",
+          "url": "https://github.com/steppergg"
+        },
+        {
+          "username": "forgottenlab",
+          "url": "https://github.com/forgottenlab"
+        }
+      ],
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "physicsdolphin: location=Beijing, China"
+      ]
+    },
+    {
+      "repository_name": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "contributors": [
+        {
+          "username": "yushui2022",
+          "url": "https://github.com/yushui2022"
+        },
+        {
+          "username": "Yeadon8888",
+          "url": "https://github.com/Yeadon8888"
+        },
+        {
+          "username": "tbs567-rgb",
+          "url": "https://github.com/tbs567-rgb"
+        },
+        {
+          "username": "ferqis",
+          "url": "https://github.com/ferqis"
+        },
+        {
+          "username": "mxl123",
+          "url": "https://github.com/mxl123"
+        }
+      ],
+      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Hong Kong",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "yushui2022: location=Hong Kong"
+      ]
+    },
+    {
+      "repository_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "contributors": [
+        {
+          "username": "teknium1",
+          "url": "https://github.com/teknium1"
+        },
+        {
+          "username": "kshitijk4poor",
+          "url": "https://github.com/kshitijk4poor"
+        },
+        {
+          "username": "c2h5oh",
+          "url": "https://github.com/c2h5oh"
+        },
+        {
+          "username": "OutThisLife",
+          "url": "https://github.com/OutThisLife"
+        },
+        {
+          "username": "BearHuddleston",
+          "url": "https://github.com/BearHuddleston"
+        }
+      ],
+      "description": "The agent that grows with you",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "BearHuddleston: location=United States"
+      ]
+    },
+    {
+      "repository_name": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "contributors": [
+        {
+          "username": "togg53192-cmd",
+          "url": "https://github.com/togg53192-cmd"
+        },
+        {
+          "username": "reblox01",
+          "url": "https://github.com/reblox01"
+        },
+        {
+          "username": "raghavraut",
+          "url": "https://github.com/raghavraut"
+        },
+        {
+          "username": "rfhwef",
+          "url": "https://github.com/rfhwef"
+        },
+        {
+          "username": "RealThanhNguyxn",
+          "url": "https://github.com/RealThanhNguyxn"
+        }
+      ],
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "primary_language": null,
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Morocco",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "reblox01: location=Casablanca, Morocco"
+      ]
+    }
+  ]
+}
