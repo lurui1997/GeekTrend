@@ -155,7 +155,7 @@ def _country_distribution(repositories: list[dict[str, Any]]) -> list[dict[str, 
 
 def _country(value: object) -> str:
     if isinstance(value, str) and value.strip():
-        return value
+        return value.strip()
     return "unknown"
 
 
