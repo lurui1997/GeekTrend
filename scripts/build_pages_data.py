@@ -119,7 +119,7 @@ def _repository_summary(repository: dict[str, Any]) -> dict[str, Any]:
         "contributor_count": len(contributors),
         "ai_agent_contributors": [agent for agent in agents if isinstance(agent, str)],
         "uses_ai_agent": bool(repository.get("uses_ai_agent")),
-        "origin_country": repository.get("origin_country") or "unknown",
+        "origin_country": _country(repository.get("origin_country")),
         "origin_confidence": repository.get("origin_confidence") or "unknown",
         "origin_evidence": repository.get("origin_evidence") or [],
     }
@@ -149,6 +149,12 @@ def _country_distribution(repositories: list[dict[str, Any]]) -> list[dict[str, 
         {"country": country, "project_count": count}
         for country, count in counts.most_common()
     ]
+
+
+def _country(value: object) -> str:
+    if isinstance(value, str) and value.strip():
+        return value
+    return "unknown"
 
 
 def _int(value: object) -> int | None:
