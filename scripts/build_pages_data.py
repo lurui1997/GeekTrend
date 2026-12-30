@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import uuid
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -64,11 +66,20 @@ def build_summary(data_root: Path) -> dict[str, Any]:
 
 
 def write_summary(summary: dict[str, Any], output: Path) -> None:
+    content = json.dumps(summary, ensure_ascii=False, indent=2) + "\n"
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    temp_path = output.with_name(f".{output.name}.{uuid.uuid4().hex}.tmp")
+    created = False
+    try:
+        with temp_path.open("x", encoding="utf-8") as target:
+            created = True
+            target.write(content)
+        if output.is_file():
+            os.chmod(temp_path, output.stat().st_mode & 0o777)
+        os.replace(temp_path, output)
+    finally:
+        if created:
+            temp_path.unlink(missing_ok=True)
 
 
 def _snapshot_summary(path: Path, payload: dict[str, Any]) -> dict[str, Any]:
