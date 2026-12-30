@@ -31,3 +31,7 @@ def fetch_trending(session: requests.Session | None = None) -> str:
         raise FetchError("fetch failed with HTTP status") from error
     except requests.RequestException as error:
         raise FetchError("fetch request failed") from error
+    finally:
+        # Only close sessions created by this function; callers own injected ones.
+        if session is None:
+            client.close()
