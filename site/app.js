@@ -106,15 +106,16 @@ const main = async () => {
   const agentLeaderboard = array(summary.agent_leaderboard);
   const countryDistribution = array(summary.country_distribution);
   const latestRepositories = array(summary.latest_repositories);
-  const ratio = typeof latest.ai_agent_project_ratio === "number"
+  const latestRatio = typeof latest.ai_agent_project_ratio === "number" && Number.isFinite(latest.ai_agent_project_ratio)
     ? latest.ai_agent_project_ratio
-    : 0;
+    : null;
+  const ratio = latestRatio ?? 0;
   const topAgent = agentLeaderboard[0];
 
   document.querySelector("#fetched-at").textContent = latest.fetched_at || "n/a";
   document.querySelector("#repo-count").textContent = latest.repository_count ?? "n/a";
   document.querySelector("#agent-count").textContent = latest.ai_agent_project_count ?? "n/a";
-  document.querySelector("#agent-ratio").textContent = formatPercent(ratio);
+  document.querySelector("#agent-ratio").textContent = formatPercent(latestRatio);
   document.querySelector("#snapshot-count").textContent = summary.snapshot_count ?? "n/a";
   document.querySelector("#latest-path").textContent = summary.latest_snapshot_path || "";
   document.querySelector("#top-agent").textContent = topAgent
@@ -126,7 +127,7 @@ const main = async () => {
     "#history-chart",
     history.slice(-12).map((row) => ({
       label: labelFromDate(row.fetched_at),
-      ratio: typeof row.ai_agent_project_ratio === "number" ? row.ai_agent_project_ratio : 0,
+      ratio: typeof row.ai_agent_project_ratio === "number" && Number.isFinite(row.ai_agent_project_ratio) ? row.ai_agent_project_ratio : null,
     })),
     "label",
     "ratio",
