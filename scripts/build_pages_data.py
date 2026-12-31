@@ -111,6 +111,8 @@ def _repository_summary(repository: dict[str, Any]) -> dict[str, Any]:
     contributors = repository.get("contributors")
     if not isinstance(contributors, list):
         contributors = []
+    else:
+        contributors = [item for item in contributors if isinstance(item, dict)]
     return {
         "repository_name": repository.get("repository_name"),
         "url": repository.get("url"),
@@ -122,7 +124,7 @@ def _repository_summary(repository: dict[str, Any]) -> dict[str, Any]:
         ],
         "uses_ai_agent": repository.get("uses_ai_agent") is True,
         "origin_country": _country(repository.get("origin_country")),
-        "origin_confidence": repository.get("origin_confidence") or "unknown",
+        "origin_confidence": _confidence(repository.get("origin_confidence")),
         "origin_evidence": repository.get("origin_evidence") or [],
     }
 
@@ -159,10 +161,16 @@ def _country(value: object) -> str:
     return "unknown"
 
 
+def _confidence(value: object) -> str:
+    if isinstance(value, str) and value in {"high", "medium", "low", "unknown"}:
+        return value
+    return "unknown"
+
+
 def _int(value: object) -> int | None:
     if isinstance(value, bool):
         return None
-    if isinstance(value, int):
+    if isinstance(value, int) and value >= 0:
         return value
     return None
 
