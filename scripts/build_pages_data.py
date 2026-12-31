@@ -117,8 +117,10 @@ def _repository_summary(repository: dict[str, Any]) -> dict[str, Any]:
         "description": repository.get("description"),
         "primary_language": repository.get("primary_language"),
         "contributor_count": len(contributors),
-        "ai_agent_contributors": [agent for agent in agents if isinstance(agent, str)],
-        "uses_ai_agent": bool(repository.get("uses_ai_agent")),
+        "ai_agent_contributors": [
+            agent for agent in agents if isinstance(agent, str) and agent.strip()
+        ],
+        "uses_ai_agent": repository.get("uses_ai_agent") is True,
         "origin_country": _country(repository.get("origin_country")),
         "origin_confidence": repository.get("origin_confidence") or "unknown",
         "origin_evidence": repository.get("origin_evidence") or [],
