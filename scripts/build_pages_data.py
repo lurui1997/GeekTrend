@@ -86,7 +86,7 @@ def _snapshot_summary(path: Path, payload: dict[str, Any]) -> dict[str, Any]:
     repository_count = _int(payload.get("repository_count"))
     ai_count = _int(payload.get("ai_agent_project_count"))
     ratio = payload.get("ai_agent_project_ratio")
-    if not isinstance(ratio, int | float) or isinstance(ratio, bool) or ratio != ratio or ratio in (float("inf"), float("-inf")):
+    if not isinstance(ratio, int | float) or isinstance(ratio, bool) or ratio != ratio or ratio in (float("inf"), float("-inf")) or not 0 <= ratio <= 1:
         ratio = None
     return {
         "path": path.as_posix(),
