@@ -125,7 +125,7 @@ def _repository_summary(repository: dict[str, Any]) -> dict[str, Any]:
         "uses_ai_agent": repository.get("uses_ai_agent") is True,
         "origin_country": _country(repository.get("origin_country")),
         "origin_confidence": _confidence(repository.get("origin_confidence")),
-        "origin_evidence": repository.get("origin_evidence") or [],
+        "origin_evidence": _origin_evidence(repository.get("origin_evidence")),
     }
 
 
@@ -153,6 +153,12 @@ def _country_distribution(repositories: list[dict[str, Any]]) -> list[dict[str, 
         {"country": country, "project_count": count}
         for country, count in counts.most_common()
     ]
+
+
+def _origin_evidence(value: object) -> list[str]:
+    if not isinstance(value, list):
+        return []
+    return [item for item in value if isinstance(item, str) and item.strip()]
 
 
 def _country(value: object) -> str:
