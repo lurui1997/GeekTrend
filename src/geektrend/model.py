@@ -23,6 +23,8 @@ def _has_url_syntax(value: str) -> bool:
 
 
 def _as_tuple(value: Sequence[Record], field_name: str) -> tuple[Record, ...]:
+    if isinstance(value, (str, bytes, bytearray, dict)):
+        raise ValidationError(f"{field_name} must be a sequence of records")
     try:
         return tuple(value)
     except TypeError as error:
