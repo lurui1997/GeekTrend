@@ -4,7 +4,7 @@ from collections.abc import Callable, Sequence
 from datetime import datetime
 from pathlib import Path
 
-from geektrend.analysis import analyze_repositories
+from geektrend.analysis import AI_AGENT_USERNAMES, analyze_repositories
 from geektrend.client import fetch_trending
 from geektrend.model import CHINA_TIME, SOURCE_URL, Repository, Snapshot
 from geektrend.parser import parse_trending
@@ -63,14 +63,21 @@ def collect(
 
 
 def _without_analysis(repositories: Sequence[Repository]) -> tuple[Repository, ...]:
-    return tuple(
-        Repository(
+    fallback: list[Repository] = []
+    for repository in repositories:
+        agents: dict[str, str] = {}
+        for contributor in repository.contributors:
+            key = contributor.username.lower()
+            if key in AI_AGENT_USERNAMES:
+                agents.setdefault(key, contributor.username)
+        fallback.append(Repository(
             repository_name=repository.repository_name,
             url=repository.url,
             contributors=repository.contributors,
             description=repository.description,
             primary_language=repository.primary_language,
             origin_evidence=("Contributor analysis failed",),
-        )
-        for repository in repositories
-    )
+            ai_agent_contributors=tuple(agents.values()),
+            uses_ai_agent=bool(agents),
+        ))
+    return tuple(fallback)
