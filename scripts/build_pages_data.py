@@ -192,9 +192,9 @@ def main() -> None:
     args = parser.parse_args()
     try:
         summary = build_summary(args.data_root)
-    except ValueError as error:
+        write_summary(summary, args.output)
+    except (ValueError, OSError) as error:
         parser.exit(1, f"error: {error}\n")
-    write_summary(summary, args.output)
 
 
 if __name__ == "__main__":
