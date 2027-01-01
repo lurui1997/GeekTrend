@@ -40,6 +40,7 @@ class Contributor:
         if (
             not isinstance(self.username, str)
             or not self.username
+            or self.username in {".", ".."}
             or "/" in self.username
             or _has_whitespace(self.username)
             or _has_url_syntax(self.username)
@@ -72,6 +73,7 @@ class Repository:
         if (
             len(segments) != 2
             or not all(segments)
+            or any(segment in {".", ".."} for segment in segments)
             or any(_has_whitespace(segment) for segment in segments)
             or any(_has_url_syntax(segment) for segment in segments)
         ):
