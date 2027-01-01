@@ -105,7 +105,12 @@ class Repository:
             raise ValidationError("uses_ai_agent must match ai_agent_contributors")
         if not isinstance(self.origin_country, str) or not self.origin_country:
             raise ValidationError("origin_country must be a non-empty string")
-        if self.origin_confidence not in {"high", "medium", "low", "unknown"}:
+        if not isinstance(self.origin_confidence, str) or self.origin_confidence not in {
+            "high",
+            "medium",
+            "low",
+            "unknown",
+        }:
             raise ValidationError("origin_confidence must be high, medium, low, or unknown")
         object.__setattr__(
             self, "origin_evidence", _as_tuple(self.origin_evidence, "origin_evidence")
