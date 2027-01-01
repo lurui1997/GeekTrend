@@ -15,6 +15,24 @@ const text = (value, fallback = "unknown") => {
 
 const array = (value) => Array.isArray(value) ? value : [];
 
+const repositoryUrl = (value) => {
+  if (typeof value !== "string") return "#";
+  try {
+    const url = new URL(value);
+    if (
+      url.protocol === "https:" &&
+      url.hostname === "github.com" &&
+      !url.username && !url.password && !url.port &&
+      /^\/[^/]+\/[^/]+\/?$/.test(url.pathname)
+    ) {
+      return url.href;
+    }
+  } catch {
+    // Invalid URLs use the same fallback as missing links.
+  }
+  return "#";
+};
+
 const renderBars = (target, rows, labelKey, valueKey, formatter = String) => {
   const element = document.querySelector(target);
   element.innerHTML = "";
@@ -64,7 +82,7 @@ const renderTable = (repositories) => {
     row.className = repo.uses_ai_agent ? "agent-hit" : "quiet-row";
     const nameCell = document.createElement("td");
     const link = document.createElement("a");
-    link.href = text(repo.url, "#");
+    link.href = repositoryUrl(repo.url);
     link.textContent = text(repo.repository_name, "unknown/repository");
     const breakElement = document.createElement("br");
     const description = document.createElement("small");
