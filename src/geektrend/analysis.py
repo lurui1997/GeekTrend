@@ -70,6 +70,9 @@ class GitHubProfileClient:
         self._session = session if session is not None else requests.Session()
         self._token = token if token is not None else os.environ.get("GITHUB_TOKEN")
 
+    def close(self) -> None:
+        self._session.close()
+
     def profile(self, username: str) -> Profile | None:
         headers = {
             "Accept": "application/vnd.github+json",
@@ -105,7 +108,19 @@ def analyze_repositories(
     client: GitHubProfileClient | None = None,
 ) -> tuple[Repository, ...]:
     """Return repositories enriched with AI-agent and country-origin analysis."""
-    profile_client = client if client is not None else GitHubProfileClient()
+    if client is not None:
+        return _analyze_repositories(repositories, client)
+    default_client = GitHubProfileClient()
+    try:
+        return _analyze_repositories(repositories, default_client)
+    finally:
+        default_client.close()
+
+
+def _analyze_repositories(
+    repositories: Sequence[Repository],
+    profile_client: GitHubProfileClient,
+) -> tuple[Repository, ...]:
     cache: dict[str, Profile | None] = {}
 
     def profile(username: str) -> Profile | None:
