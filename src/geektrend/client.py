@@ -28,7 +28,9 @@ def fetch_trending(session: requests.Session | None = None) -> str:
     except requests.ConnectionError as error:
         raise FetchError("fetch connection failed") from error
     except requests.HTTPError as error:
-        raise FetchError("fetch failed with HTTP status") from error
+        status = error.response.status_code if error.response is not None else None
+        detail = f" {status}" if isinstance(status, int) else ""
+        raise FetchError(f"fetch failed with HTTP status{detail}") from error
     except requests.RequestException as error:
         raise FetchError("fetch request failed") from error
     finally:
