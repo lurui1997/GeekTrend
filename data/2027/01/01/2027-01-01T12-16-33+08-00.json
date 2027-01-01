@@ -1,0 +1,382 @@
+{
+  "fetched_at": "2027-01-01T12:16:33+08:00",
+  "source_url": "https://github.com/trending/",
+  "repository_count": 11,
+  "ai_agent_project_count": 7,
+  "ai_agent_project_ratio": 0.6364,
+  "repositories": [
+    {
+      "repository_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "contributors": [
+        {
+          "username": "0x0funky",
+          "url": "https://github.com/0x0funky"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "hwl668",
+          "url": "https://github.com/hwl668"
+        },
+        {
+          "username": "freespace8",
+          "url": "https://github.com/freespace8"
+        },
+        {
+          "username": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
+        }
+      ],
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "contributors": [
+        {
+          "username": "mattpocock",
+          "url": "https://github.com/mattpocock"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "joelhooks",
+          "url": "https://github.com/joelhooks"
+        }
+      ],
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "primary_language": "Shell",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "contributors": [
+        {
+          "username": "ajmallesh",
+          "url": "https://github.com/ajmallesh"
+        },
+        {
+          "username": "ezl-keygraph",
+          "url": "https://github.com/ezl-keygraph"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "keygraphVarun",
+          "url": "https://github.com/keygraphVarun"
+        },
+        {
+          "username": "george-keygraph",
+          "url": "https://github.com/george-keygraph"
+        }
+      ],
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "contributors": [
+        {
+          "username": "myhloli",
+          "url": "https://github.com/myhloli"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Sidney233",
+          "url": "https://github.com/Sidney233"
+        },
+        {
+          "username": "dt-yy",
+          "url": "https://github.com/dt-yy"
+        }
+      ],
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "myhloli: location=Shanghai",
+        "Sidney233: location=3663 Zhongshan Road North, Shanghai, China"
+      ]
+    },
+    {
+      "repository_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "contributors": [
+        {
+          "username": "soxoj",
+          "url": "https://github.com/soxoj"
+        },
+        {
+          "username": "kustermariocoding",
+          "url": "https://github.com/kustermariocoding"
+        },
+        {
+          "username": "GeneralTony007",
+          "url": "https://github.com/GeneralTony007"
+        }
+      ],
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "Netherlands",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "soxoj: location=Amsterdam, Netherlands"
+      ]
+    },
+    {
+      "repository_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "contributors": [
+        {
+          "username": "mogery",
+          "url": "https://github.com/mogery"
+        },
+        {
+          "username": "nickscamara",
+          "url": "https://github.com/nickscamara"
+        },
+        {
+          "username": "rafaelsideguide",
+          "url": "https://github.com/rafaelsideguide"
+        },
+        {
+          "username": "abimaelmartell",
+          "url": "https://github.com/abimaelmartell"
+        }
+      ],
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "contributors": [
+        {
+          "username": "shinyobjectz",
+          "url": "https://github.com/shinyobjectz"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Sarverott",
+          "url": "https://github.com/Sarverott"
+        },
+        {
+          "username": "JimGHTB12",
+          "url": "https://github.com/JimGHTB12"
+        },
+        {
+          "username": "SirSicard",
+          "url": "https://github.com/SirSicard"
+        }
+      ],
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "primary_language": "TypeScript",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "contributors": [
+        {
+          "username": "abelanger5",
+          "url": "https://github.com/abelanger5"
+        },
+        {
+          "username": "mrkaye97",
+          "url": "https://github.com/mrkaye97"
+        },
+        {
+          "username": "grutt",
+          "url": "https://github.com/grutt"
+        },
+        {
+          "username": "mnafees",
+          "url": "https://github.com/mnafees"
+        }
+      ],
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "primary_language": "Go",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "United States",
+      "origin_confidence": "low",
+      "origin_evidence": [
+        "grutt: location=New York, NY"
+      ]
+    },
+    {
+      "repository_name": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "contributors": [
+        {
+          "username": "WillemJiang",
+          "url": "https://github.com/WillemJiang"
+        },
+        {
+          "username": "MagicCube",
+          "url": "https://github.com/MagicCube"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "hetaoBackend",
+          "url": "https://github.com/hetaoBackend"
+        },
+        {
+          "username": "henry-byted",
+          "url": "https://github.com/henry-byted"
+        }
+      ],
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "unknown",
+      "origin_confidence": "unknown",
+      "origin_evidence": [
+        "No public contributor location signal found"
+      ]
+    },
+    {
+      "repository_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "contributors": [
+        {
+          "username": "physicsdolphin",
+          "url": "https://github.com/physicsdolphin"
+        },
+        {
+          "username": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "username": "Catnip202X",
+          "url": "https://github.com/Catnip202X"
+        },
+        {
+          "username": "steppergg",
+          "url": "https://github.com/steppergg"
+        },
+        {
+          "username": "Unbistrackted",
+          "url": "https://github.com/Unbistrackted"
+        }
+      ],
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "primary_language": "Rust",
+      "ai_agent_contributors": [
+        "claude"
+      ],
+      "uses_ai_agent": true,
+      "origin_country": "China",
+      "origin_confidence": "high",
+      "origin_evidence": [
+        "physicsdolphin: location=Beijing, China"
+      ]
+    },
+    {
+      "repository_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "contributors": [
+        {
+          "username": "yiranyyu",
+          "url": "https://github.com/yiranyyu"
+        },
+        {
+          "username": "tc-mb",
+          "url": "https://github.com/tc-mb"
+        },
+        {
+          "username": "iceflame89",
+          "url": "https://github.com/iceflame89"
+        },
+        {
+          "username": "yaoyuanTHU",
+          "url": "https://github.com/yaoyuanTHU"
+        },
+        {
+          "username": "YuzaChongyi",
+          "url": "https://github.com/YuzaChongyi"
+        }
+      ],
+      "description": "See, listen, and speak while thinking and acting.",
+      "primary_language": "Python",
+      "ai_agent_contributors": [],
+      "uses_ai_agent": false,
+      "origin_country": "China",
+      "origin_confidence": "medium",
+      "origin_evidence": [
+        "yiranyyu: location=Beijing",
+        "yaoyuanTHU: location=Beijing"
+      ]
+    }
+  ]
+}
